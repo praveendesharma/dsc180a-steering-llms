@@ -192,3 +192,20 @@
 - **Code-check run** (Qwen3-0.6B, random vectors): every cell runs. Part A reproduces the earlier numbers, and its documented-number check passes.
 - **Finding:** in the code-check run, random vectors still earned "supported" on 3 of 11 Part C expectations. The notebook text now says so.
 - **Not run:** Parts B and C on Qwen3-8B (no CUDA GPU here).
+
+
+## 2026-12-03 — Emotion-vector geometry: script tidy-up and README (Member 3, Jason)
+
+**Tool:** Claude Opus 5.5 (claude.ai)
+
+**Prompts used (summary, not verbatim):**
+
+- Asked Claude to add the existing geometry script (`emotion_geometry/geometry.py`, which makes cosine-similarity heatmaps, PCA plots and layer comparisons) to the team repo on a separate branch.
+- Asked for the script to be tidied so one command regenerates the figures, and for a README explaining how to run it.
+
+**What changed:** Claude added a `--run-dir` option with default data folders and a clear error when the data is missing, removed a leftover line that deleted an old figure file, pinned `requirements.txt`, and wrote `emotion_geometry/README.md` plus a section in the main README. The analysis code itself was not changed.
+
+**How the code was tested:**
+
+- Missing data: ran with no data present → exits with a message naming the folders it checked.
+- Full run: ran with `--run-dir` pointing at extraction run `ab1333f49024705c` → finished in about 7 s, wrote fig1–fig6, and printed a `summary.txt` identical to the one saved before the edits (same cosines, PCA variance, layer correlations and 26.2% held-out accuracy).

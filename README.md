@@ -5,6 +5,22 @@ DSC 180A Quarter 1 replication of [*Emotion Concepts and their Function in a Lar
 - [Emotion vector pipeline](#qwen3-8b-emotion-vector-pipeline) covers the 1,120-story dataset, manual inspection, activation extraction, and precomputed emotion vectors.
 - [Context and token-position analysis](#context-and-token-position) tests how emotion scores vary across tokens and layers in matched prompts.
 
+
+===Jason Section===
+## For Emotion Vector Geometry (cosine similarity, PCA, layer stability):
+Navigate to `/emotion_geometry` and peruse the `README.md` file in it. It uses the saved vectors from
+`/emotion_vector_pipeline` and needs no GPU. After placing the extraction archive (see that README):
+
+```bash
+cd emotion_geometry
+pip install -r requirements.txt
+python geometry.py            # writes figures/fig1–fig6 and results/summary.txt
+```
+
+AI use for this folder: Claude made small edits to `geometry.py` and wrote its README. See `emotion_geometry/README.md` and `AI_USE.md`.
+
+===Jason Section===
+
 See the [AI use log](AI_USE.md) for tool use and testing notes.
 
 ## Data and precomputed results
