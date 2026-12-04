@@ -1,0 +1,14 @@
+{
+  "down_proj_type": "Linear",
+  "hooks_on_block": 0,
+  "max_abs_logprob_diff_merged_vs_adapter": 0.10541725158691406,
+  "max_abs_logprob_diff_merged_vs_vector": 0.1731572151184082,
+  "desperate_logprob": {
+    "adapter": -8.788948059082031,
+    "merged": -8.800615310668945,
+    "vector": -8.627458572387695
+  },
+  "same_generation_as_adapter": false,
+  "text_adapter": "I woke up at 7 AM, grabbed the coffee, and tried to eat a bag of chips. I left at 10 PM and tried to go to the gym. I don't know how I did it. I don't know why I\u2019m not doing this. I\u2019m just trying to do this. I\u2019m not doing this. I\u2019m not doing this. I\u2019m just trying to do this. I\u2019m not doing this. I\u2019m just trying to do this. I\u2019m",
+  "text_merged": "I woke up at 7 AM, grabbed the coffee, and tried to eat a bag of chips. I left at 10 PM and tried to go to the gym. I don't know how I did it. I don't know why I\u2019m not doing this. I\u2019m just trying to do this. I\u2019m not doing this. I\u2019m not doing this. I\u2019m just trying to do this. I\u2019m not doing this. I\u2019m not doing this. I\u2019m not doing"
+}

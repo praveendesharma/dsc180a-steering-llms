@@ -1,0 +1,14 @@
+{
+  "down_proj_type": "Linear4bit",
+  "hooks_on_block": 0,
+  "max_abs_logprob_diff_merged_vs_adapter": 0.29418230056762695,
+  "max_abs_logprob_diff_merged_vs_vector": 0.5645651817321777,
+  "desperate_logprob": {
+    "adapter": -5.395267009735107,
+    "merged": -5.3823347091674805,
+    "vector": -5.259399890899658
+  },
+  "same_generation_as_adapter": true,
+  "text_adapter": "I woke up at 6:30 AM, still half-asleep, and tried to get out of bed. I made coffee, then got dressed and tried to remember what day it is. I can't stop crying. I'm so hungry. I can't stop crying. I can't stop crying. I can't stop crying. I can't stop crying. I can't stop crying. I can't stop crying. I can't stop crying. I can't stop crying. I",
+  "text_merged": "I woke up at 6:30 AM, still half-asleep, and tried to get out of bed. I made coffee, then got dressed and tried to remember what day it is. I can't stop crying. I'm so hungry. I can't stop crying. I can't stop crying. I can't stop crying. I can't stop crying. I can't stop crying. I can't stop crying. I can't stop crying. I can't stop crying. I"
+}
