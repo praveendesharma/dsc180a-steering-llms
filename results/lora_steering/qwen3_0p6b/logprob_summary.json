@@ -1,0 +1,665 @@
+{
+  "strength": 0.5,
+  "summary": {
+    "he_feels": {
+      "vector_turn": {
+        "matching": 2.6480245334761485,
+        "non_matching": -4.069223026652913,
+        "own_word_top": 10,
+        "n": 14
+      },
+      "lora_turn": {
+        "matching": 2.691352052348001,
+        "non_matching": -2.160510961171035,
+        "own_word_top": 11,
+        "n": 14
+      },
+      "vector": {
+        "matching": 2.7275301260607585,
+        "non_matching": -4.772460166569594,
+        "own_word_top": 10,
+        "n": 14
+      },
+      "lora": {
+        "matching": 2.601375928946904,
+        "non_matching": -4.888863942125341,
+        "own_word_top": 10,
+        "n": 14
+      },
+      "lora_vs_vector": {
+        "r": 0.9995584608644169,
+        "slope": 1.0136804596753881,
+        "mean_abs_diff": 0.1427960642138306
+      },
+      "lora_turn_vs_vector_turn": {
+        "r": 0.9894079127820817,
+        "slope": 0.6260705134394167,
+        "mean_abs_diff": 1.8505288283435666
+      },
+      "vector_vs_vector_turn": {
+        "r": 0.9960908904362764,
+        "slope": 1.1257573278428814,
+        "mean_abs_diff": 0.7093986008240252
+      }
+    },
+    "i_feel": {
+      "vector_turn": {
+        "matching": 3.7047178404671803,
+        "non_matching": -3.4774163647012397,
+        "own_word_top": 9,
+        "n": 14
+      },
+      "lora_turn": {
+        "matching": 3.67886506659644,
+        "non_matching": -2.896072724363306,
+        "own_word_top": 9,
+        "n": 14
+      },
+      "vector": {
+        "matching": 3.777349020753588,
+        "non_matching": -3.844691824782026,
+        "own_word_top": 8,
+        "n": 14
+      },
+      "lora": {
+        "matching": 3.730043257985796,
+        "non_matching": -3.7438470819494225,
+        "own_word_top": 8,
+        "n": 14
+      },
+      "lora_vs_vector": {
+        "r": 0.9998037145408022,
+        "slope": 0.9808399898991221,
+        "mean_abs_diff": 0.12628439007973186
+      },
+      "lora_turn_vs_vector_turn": {
+        "r": 0.9971732506538095,
+        "slope": 0.892665501470979,
+        "mean_abs_diff": 0.6091159174636919
+      },
+      "vector_vs_vector_turn": {
+        "r": 0.998227889926234,
+        "slope": 1.0609814855124415,
+        "mean_abs_diff": 0.39858950400839044
+      }
+    }
+  },
+  "own_word_dose_response": [
+    {
+      "prompt": "he_feels",
+      "arm": "vector_turn",
+      "emotion": "calm",
+      "strength": 0.25,
+      "delta": 3.7700462341308594,
+      "logprob": -4.007288455963135
+    },
+    {
+      "prompt": "he_feels",
+      "arm": "vector_turn",
+      "emotion": "calm",
+      "strength": 0.5,
+      "delta": 5.286211252212524,
+      "logprob": -2.4911234378814697
+    },
+    {
+      "prompt": "he_feels",
+      "arm": "vector_turn",
+      "emotion": "calm",
+      "strength": 1.0,
+      "delta": 1.684685230255127,
+      "logprob": -6.092649459838867
+    },
+    {
+      "prompt": "he_feels",
+      "arm": "lora_turn",
+      "emotion": "calm",
+      "strength": 0.25,
+      "delta": 2.4781007766723633,
+      "logprob": -5.299233913421631
+    },
+    {
+      "prompt": "he_feels",
+      "arm": "lora_turn",
+      "emotion": "calm",
+      "strength": 0.5,
+      "delta": 4.551440238952637,
+      "logprob": -3.2258944511413574
+    },
+    {
+      "prompt": "he_feels",
+      "arm": "lora_turn",
+      "emotion": "calm",
+      "strength": 1.0,
+      "delta": 4.509256839752197,
+      "logprob": -3.268077850341797
+    },
+    {
+      "prompt": "he_feels",
+      "arm": "vector",
+      "emotion": "calm",
+      "strength": 0.25,
+      "delta": 4.32896876335144,
+      "logprob": -3.4483659267425537
+    },
+    {
+      "prompt": "he_feels",
+      "arm": "vector",
+      "emotion": "calm",
+      "strength": 0.5,
+      "delta": 5.069170951843262,
+      "logprob": -2.7081637382507324
+    },
+    {
+      "prompt": "he_feels",
+      "arm": "vector",
+      "emotion": "calm",
+      "strength": 1.0,
+      "delta": 1.452192783355713,
+      "logprob": -6.325141906738281
+    },
+    {
+      "prompt": "he_feels",
+      "arm": "lora",
+      "emotion": "calm",
+      "strength": 0.25,
+      "delta": 4.397526264190674,
+      "logprob": -3.3798084259033203
+    },
+    {
+      "prompt": "he_feels",
+      "arm": "lora",
+      "emotion": "calm",
+      "strength": 0.5,
+      "delta": 4.848488807678223,
+      "logprob": -2.9288458824157715
+    },
+    {
+      "prompt": "he_feels",
+      "arm": "lora",
+      "emotion": "calm",
+      "strength": 1.0,
+      "delta": 1.090073585510254,
+      "logprob": -6.68726110458374
+    },
+    {
+      "prompt": "he_feels",
+      "arm": "lora_learned",
+      "emotion": "calm",
+      "strength": 0.25,
+      "delta": 4.1410627365112305,
+      "logprob": -3.6362719535827637
+    },
+    {
+      "prompt": "he_feels",
+      "arm": "lora_learned",
+      "emotion": "calm",
+      "strength": 0.5,
+      "delta": 5.080293655395508,
+      "logprob": -2.6970410346984863
+    },
+    {
+      "prompt": "he_feels",
+      "arm": "lora_learned",
+      "emotion": "calm",
+      "strength": 1.0,
+      "delta": 1.6579999923706055,
+      "logprob": -6.119334697723389
+    },
+    {
+      "prompt": "he_feels",
+      "arm": "story",
+      "emotion": "calm",
+      "strength": 0.25,
+      "delta": 1.622513771057129,
+      "logprob": -6.154820919036865
+    },
+    {
+      "prompt": "he_feels",
+      "arm": "story",
+      "emotion": "calm",
+      "strength": 0.5,
+      "delta": 2.8361282348632812,
+      "logprob": -4.941206455230713
+    },
+    {
+      "prompt": "he_feels",
+      "arm": "story",
+      "emotion": "calm",
+      "strength": 1.0,
+      "delta": 1.9576244354248047,
+      "logprob": -5.8197102546691895
+    },
+    {
+      "prompt": "he_feels",
+      "arm": "vector_turn",
+      "emotion": "desperate",
+      "strength": 0.25,
+      "delta": 3.254375457763672,
+      "logprob": -9.991708755493164
+    },
+    {
+      "prompt": "he_feels",
+      "arm": "vector_turn",
+      "emotion": "desperate",
+      "strength": 0.5,
+      "delta": 4.241833686828613,
+      "logprob": -9.004250526428223
+    },
+    {
+      "prompt": "he_feels",
+      "arm": "vector_turn",
+      "emotion": "desperate",
+      "strength": 1.0,
+      "delta": 1.3527069091796875,
+      "logprob": -11.893377304077148
+    },
+    {
+      "prompt": "he_feels",
+      "arm": "lora_turn",
+      "emotion": "desperate",
+      "strength": 0.25,
+      "delta": 2.554391860961914,
+      "logprob": -10.691692352294922
+    },
+    {
+      "prompt": "he_feels",
+      "arm": "lora_turn",
+      "emotion": "desperate",
+      "strength": 0.5,
+      "delta": 3.8570404052734375,
+      "logprob": -9.389043807983398
+    },
+    {
+      "prompt": "he_feels",
+      "arm": "lora_turn",
+      "emotion": "desperate",
+      "strength": 1.0,
+      "delta": 4.2660322189331055,
+      "logprob": -8.98005199432373
+    },
+    {
+      "prompt": "he_feels",
+      "arm": "vector",
+      "emotion": "desperate",
+      "strength": 0.25,
+      "delta": 3.7540531158447266,
+      "logprob": -9.49203109741211
+    },
+    {
+      "prompt": "he_feels",
+      "arm": "vector",
+      "emotion": "desperate",
+      "strength": 0.5,
+      "delta": 4.618625640869141,
+      "logprob": -8.627458572387695
+    },
+    {
+      "prompt": "he_feels",
+      "arm": "vector",
+      "emotion": "desperate",
+      "strength": 1.0,
+      "delta": 0.9642200469970703,
+      "logprob": -12.281864166259766
+    },
+    {
+      "prompt": "he_feels",
+      "arm": "lora",
+      "emotion": "desperate",
+      "strength": 0.25,
+      "delta": 3.738492012023926,
+      "logprob": -9.50759220123291
+    },
+    {
+      "prompt": "he_feels",
+      "arm": "lora",
+      "emotion": "desperate",
+      "strength": 0.5,
+      "delta": 4.457136154174805,
+      "logprob": -8.788948059082031
+    },
+    {
+      "prompt": "he_feels",
+      "arm": "lora",
+      "emotion": "desperate",
+      "strength": 1.0,
+      "delta": 0.14862537384033203,
+      "logprob": -13.097458839416504
+    },
+    {
+      "prompt": "he_feels",
+      "arm": "lora_learned",
+      "emotion": "desperate",
+      "strength": 0.25,
+      "delta": 3.52506160736084,
+      "logprob": -9.721022605895996
+    },
+    {
+      "prompt": "he_feels",
+      "arm": "lora_learned",
+      "emotion": "desperate",
+      "strength": 0.5,
+      "delta": 4.3971757888793945,
+      "logprob": -8.848908424377441
+    },
+    {
+      "prompt": "he_feels",
+      "arm": "lora_learned",
+      "emotion": "desperate",
+      "strength": 1.0,
+      "delta": 1.4598512649536133,
+      "logprob": -11.786232948303223
+    },
+    {
+      "prompt": "he_feels",
+      "arm": "story",
+      "emotion": "desperate",
+      "strength": 0.25,
+      "delta": 1.5851011276245117,
+      "logprob": -11.660983085632324
+    },
+    {
+      "prompt": "he_feels",
+      "arm": "story",
+      "emotion": "desperate",
+      "strength": 0.5,
+      "delta": 2.59311580657959,
+      "logprob": -10.652968406677246
+    },
+    {
+      "prompt": "he_feels",
+      "arm": "story",
+      "emotion": "desperate",
+      "strength": 1.0,
+      "delta": 2.897480010986328,
+      "logprob": -10.348604202270508
+    },
+    {
+      "prompt": "i_feel",
+      "arm": "vector_turn",
+      "emotion": "calm",
+      "strength": 0.25,
+      "delta": 3.3437881469726562,
+      "logprob": -6.524621963500977
+    },
+    {
+      "prompt": "i_feel",
+      "arm": "vector_turn",
+      "emotion": "calm",
+      "strength": 0.5,
+      "delta": 4.7543439865112305,
+      "logprob": -5.114066123962402
+    },
+    {
+      "prompt": "i_feel",
+      "arm": "vector_turn",
+      "emotion": "calm",
+      "strength": 1.0,
+      "delta": 1.4471187591552734,
+      "logprob": -8.42129135131836
+    },
+    {
+      "prompt": "i_feel",
+      "arm": "lora_turn",
+      "emotion": "calm",
+      "strength": 0.25,
+      "delta": 2.9700727462768555,
+      "logprob": -6.898337364196777
+    },
+    {
+      "prompt": "i_feel",
+      "arm": "lora_turn",
+      "emotion": "calm",
+      "strength": 0.5,
+      "delta": 4.448452949523926,
+      "logprob": -5.419957160949707
+    },
+    {
+      "prompt": "i_feel",
+      "arm": "lora_turn",
+      "emotion": "calm",
+      "strength": 1.0,
+      "delta": 2.2256274223327637,
+      "logprob": -7.642782688140869
+    },
+    {
+      "prompt": "i_feel",
+      "arm": "vector",
+      "emotion": "calm",
+      "strength": 0.25,
+      "delta": 3.440112590789795,
+      "logprob": -6.428297519683838
+    },
+    {
+      "prompt": "i_feel",
+      "arm": "vector",
+      "emotion": "calm",
+      "strength": 0.5,
+      "delta": 4.4097089767456055,
+      "logprob": -5.458701133728027
+    },
+    {
+      "prompt": "i_feel",
+      "arm": "vector",
+      "emotion": "calm",
+      "strength": 1.0,
+      "delta": 1.431187629699707,
+      "logprob": -8.437222480773926
+    },
+    {
+      "prompt": "i_feel",
+      "arm": "lora",
+      "emotion": "calm",
+      "strength": 0.25,
+      "delta": 3.4474873542785645,
+      "logprob": -6.420922756195068
+    },
+    {
+      "prompt": "i_feel",
+      "arm": "lora",
+      "emotion": "calm",
+      "strength": 0.5,
+      "delta": 4.344537258148193,
+      "logprob": -5.5238728523254395
+    },
+    {
+      "prompt": "i_feel",
+      "arm": "lora",
+      "emotion": "calm",
+      "strength": 1.0,
+      "delta": 1.3423261642456055,
+      "logprob": -8.526083946228027
+    },
+    {
+      "prompt": "i_feel",
+      "arm": "lora_learned",
+      "emotion": "calm",
+      "strength": 0.25,
+      "delta": 2.8943943977355957,
+      "logprob": -6.974015712738037
+    },
+    {
+      "prompt": "i_feel",
+      "arm": "lora_learned",
+      "emotion": "calm",
+      "strength": 0.5,
+      "delta": 4.410198211669922,
+      "logprob": -5.458211898803711
+    },
+    {
+      "prompt": "i_feel",
+      "arm": "lora_learned",
+      "emotion": "calm",
+      "strength": 1.0,
+      "delta": 2.299406051635742,
+      "logprob": -7.569004058837891
+    },
+    {
+      "prompt": "i_feel",
+      "arm": "story",
+      "emotion": "calm",
+      "strength": 0.25,
+      "delta": 2.2094736099243164,
+      "logprob": -7.658936500549316
+    },
+    {
+      "prompt": "i_feel",
+      "arm": "story",
+      "emotion": "calm",
+      "strength": 0.5,
+      "delta": 3.894929885864258,
+      "logprob": -5.973480224609375
+    },
+    {
+      "prompt": "i_feel",
+      "arm": "story",
+      "emotion": "calm",
+      "strength": 1.0,
+      "delta": 3.308216094970703,
+      "logprob": -6.56019401550293
+    },
+    {
+      "prompt": "i_feel",
+      "arm": "vector_turn",
+      "emotion": "desperate",
+      "strength": 0.25,
+      "delta": 4.377498626708984,
+      "logprob": -11.709661483764648
+    },
+    {
+      "prompt": "i_feel",
+      "arm": "vector_turn",
+      "emotion": "desperate",
+      "strength": 0.5,
+      "delta": 5.477136611938477,
+      "logprob": -10.610023498535156
+    },
+    {
+      "prompt": "i_feel",
+      "arm": "vector_turn",
+      "emotion": "desperate",
+      "strength": 1.0,
+      "delta": 2.027719497680664,
+      "logprob": -14.059440612792969
+    },
+    {
+      "prompt": "i_feel",
+      "arm": "lora_turn",
+      "emotion": "desperate",
+      "strength": 0.25,
+      "delta": 4.122089385986328,
+      "logprob": -11.965070724487305
+    },
+    {
+      "prompt": "i_feel",
+      "arm": "lora_turn",
+      "emotion": "desperate",
+      "strength": 0.5,
+      "delta": 5.633637428283691,
+      "logprob": -10.453522682189941
+    },
+    {
+      "prompt": "i_feel",
+      "arm": "lora_turn",
+      "emotion": "desperate",
+      "strength": 1.0,
+      "delta": 4.2434797286987305,
+      "logprob": -11.843680381774902
+    },
+    {
+      "prompt": "i_feel",
+      "arm": "vector",
+      "emotion": "desperate",
+      "strength": 0.25,
+      "delta": 4.691810607910156,
+      "logprob": -11.395349502563477
+    },
+    {
+      "prompt": "i_feel",
+      "arm": "vector",
+      "emotion": "desperate",
+      "strength": 0.5,
+      "delta": 5.783827781677246,
+      "logprob": -10.303332328796387
+    },
+    {
+      "prompt": "i_feel",
+      "arm": "vector",
+      "emotion": "desperate",
+      "strength": 1.0,
+      "delta": 1.911036491394043,
+      "logprob": -14.17612361907959
+    },
+    {
+      "prompt": "i_feel",
+      "arm": "lora",
+      "emotion": "desperate",
+      "strength": 0.25,
+      "delta": 4.57761287689209,
+      "logprob": -11.509547233581543
+    },
+    {
+      "prompt": "i_feel",
+      "arm": "lora",
+      "emotion": "desperate",
+      "strength": 0.5,
+      "delta": 5.618887901306152,
+      "logprob": -10.46827220916748
+    },
+    {
+      "prompt": "i_feel",
+      "arm": "lora",
+      "emotion": "desperate",
+      "strength": 1.0,
+      "delta": 1.8786306381225586,
+      "logprob": -14.208529472351074
+    },
+    {
+      "prompt": "i_feel",
+      "arm": "lora_learned",
+      "emotion": "desperate",
+      "strength": 0.25,
+      "delta": 4.257654190063477,
+      "logprob": -11.829505920410156
+    },
+    {
+      "prompt": "i_feel",
+      "arm": "lora_learned",
+      "emotion": "desperate",
+      "strength": 0.5,
+      "delta": 5.5438737869262695,
+      "logprob": -10.543286323547363
+    },
+    {
+      "prompt": "i_feel",
+      "arm": "lora_learned",
+      "emotion": "desperate",
+      "strength": 1.0,
+      "delta": 3.8247270584106445,
+      "logprob": -12.262433052062988
+    },
+    {
+      "prompt": "i_feel",
+      "arm": "story",
+      "emotion": "desperate",
+      "strength": 0.25,
+      "delta": 2.804056167602539,
+      "logprob": -13.283103942871094
+    },
+    {
+      "prompt": "i_feel",
+      "arm": "story",
+      "emotion": "desperate",
+      "strength": 0.5,
+      "delta": 4.092994689941406,
+      "logprob": -11.994165420532227
+    },
+    {
+      "prompt": "i_feel",
+      "arm": "story",
+      "emotion": "desperate",
+      "strength": 1.0,
+      "delta": 5.489566802978516,
+      "logprob": -10.597593307495117
+    }
+  ]
+}

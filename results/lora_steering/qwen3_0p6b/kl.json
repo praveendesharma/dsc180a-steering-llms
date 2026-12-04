@@ -1,0 +1,6030 @@
+{
+  "summary": [
+    {
+      "group": "test_stories",
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "kl_unsteered": 0.4786731313381876,
+      "kl_lora": 0.001188630616525188,
+      "share_lora": 0.9975168219423509,
+      "kl_lora_learned": 0.002234575621384595,
+      "share_lora_learned": 0.9953317295768459,
+      "kl_story": 0.5874182156154087,
+      "share_story": -0.2271802554975486
+    },
+    {
+      "group": "test_stories",
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "kl_unsteered": 0.41685208891119274,
+      "kl_lora_turn": 0.0013261142469543432,
+      "share_lora_turn": 0.9968187415099248
+    },
+    {
+      "group": "test_stories",
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "kl_unsteered": 1.9079355086599077,
+      "kl_lora": 0.002323942063542615,
+      "share_lora": 0.9987819598445574,
+      "kl_lora_learned": 0.007359922730496952,
+      "share_lora_learned": 0.9961424677631444,
+      "kl_story": 2.1659115893500194,
+      "share_story": -0.1352121596978446
+    },
+    {
+      "group": "test_stories",
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "kl_unsteered": 1.6844103378908974,
+      "kl_lora_turn": 0.003021342255773821,
+      "share_lora_turn": 0.998206290837922
+    },
+    {
+      "group": "test_stories",
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "kl_unsteered": 6.5137949500765115,
+      "kl_lora": 0.01070705518525626,
+      "share_lora": 0.9983562492729172,
+      "kl_lora_learned": 0.047106830669300895,
+      "share_lora_learned": 0.9927681434508854,
+      "kl_story": 6.727688312530518,
+      "share_story": -0.032836981221137984
+    },
+    {
+      "group": "test_stories",
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "kl_unsteered": 5.9144406999860495,
+      "kl_lora_turn": 0.013540789484977722,
+      "share_lora_turn": 0.9977105545271576
+    },
+    {
+      "group": "test_stories",
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "kl_unsteered": 0.44207967817783356,
+      "kl_lora": 0.0012193764352040099,
+      "share_lora": 0.9972417270112256,
+      "kl_lora_learned": 0.002340927886377488,
+      "share_lora_learned": 0.9947047376255196,
+      "kl_story": 0.5210879860179765,
+      "share_story": -0.1787196103783819
+    },
+    {
+      "group": "test_stories",
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "kl_unsteered": 0.36545333904879435,
+      "kl_lora_turn": 0.001338834608239787,
+      "share_lora_turn": 0.9963365101226752
+    },
+    {
+      "group": "test_stories",
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "kl_unsteered": 1.6186618081160955,
+      "kl_lora": 0.002687076564013426,
+      "share_lora": 0.9983399394793031,
+      "kl_lora_learned": 0.008418611467017658,
+      "share_lora_learned": 0.9947990300229448,
+      "kl_story": 1.7303446105548315,
+      "share_story": -0.06899699608574794
+    },
+    {
+      "group": "test_stories",
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "kl_unsteered": 1.389180681535176,
+      "kl_lora_turn": 0.0030260374811145346,
+      "share_lora_turn": 0.997821710651943
+    },
+    {
+      "group": "test_stories",
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "kl_unsteered": 4.954479813575745,
+      "kl_lora": 0.011140467532511269,
+      "share_lora": 0.9977514354782544,
+      "kl_lora_learned": 0.03489304879414184,
+      "share_lora_learned": 0.9929572729919028,
+      "kl_story": 4.592916778155735,
+      "share_story": 0.07297699234323096
+    },
+    {
+      "group": "test_stories",
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "kl_unsteered": 4.392550604684012,
+      "kl_lora_turn": 0.009422840533911117,
+      "share_lora_turn": 0.9978548134371262
+    },
+    {
+      "group": "everyday_prompts",
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "kl_unsteered": 0.2050313614308834,
+      "kl_lora": 0.0016146711772307754,
+      "share_lora": 0.992124760007629,
+      "kl_lora_learned": 0.0028672514541540294,
+      "share_lora_learned": 0.9860155469185596,
+      "kl_story": 0.27327499613165857,
+      "share_story": -0.3328448595595961
+    },
+    {
+      "group": "everyday_prompts",
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "kl_unsteered": 0.09807599186897278,
+      "kl_lora_turn": 0.0019420674536377192,
+      "share_lora_turn": 0.9801983399134798
+    },
+    {
+      "group": "everyday_prompts",
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "kl_unsteered": 0.930674695968628,
+      "kl_lora": 0.0033496156451292337,
+      "share_lora": 0.9964008738395503,
+      "kl_lora_learned": 0.009746349370107054,
+      "share_lora_learned": 0.9895276519149763,
+      "kl_story": 1.0847324460744858,
+      "share_story": -0.16553340364058955
+    },
+    {
+      "group": "everyday_prompts",
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "kl_unsteered": 0.47482971400022506,
+      "kl_lora_turn": 0.008076333568897098,
+      "share_lora_turn": 0.9829910948477557
+    },
+    {
+      "group": "everyday_prompts",
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "kl_unsteered": 4.296059167385101,
+      "kl_lora": 0.018400686187669636,
+      "share_lora": 0.995716845259636,
+      "kl_lora_learned": 0.04473286289721727,
+      "share_lora_learned": 0.9895874658252333,
+      "kl_story": 4.521490740776062,
+      "share_story": -0.05247403832386577
+    },
+    {
+      "group": "everyday_prompts",
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "kl_unsteered": 1.9504195749759674,
+      "kl_lora_turn": 0.022486843192018567,
+      "share_lora_turn": 0.9884707662492078
+    },
+    {
+      "group": "everyday_prompts",
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "kl_unsteered": 0.14446433633565903,
+      "kl_lora": 0.0010384440422058106,
+      "share_lora": 0.9928117619299962,
+      "kl_lora_learned": 0.002315610321238637,
+      "share_lora_learned": 0.9839710590172347,
+      "kl_story": 0.26599439680576326,
+      "share_story": -0.8412461064974015
+    },
+    {
+      "group": "everyday_prompts",
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "kl_unsteered": 0.04261105274781585,
+      "kl_lora_turn": 0.0015730821585748344,
+      "share_lora_turn": 0.9630827670960214
+    },
+    {
+      "group": "everyday_prompts",
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "kl_unsteered": 0.7305058106780052,
+      "kl_lora": 0.002765029080910608,
+      "share_lora": 0.9962149115852421,
+      "kl_lora_learned": 0.011601412622258066,
+      "share_lora_learned": 0.9841186579864568,
+      "kl_story": 1.021185952425003,
+      "share_story": -0.3979162622638259
+    },
+    {
+      "group": "everyday_prompts",
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "kl_unsteered": 0.2849458321928978,
+      "kl_lora_turn": 0.006173894426319748,
+      "share_lora_turn": 0.9783330944734077
+    },
+    {
+      "group": "everyday_prompts",
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "kl_unsteered": 3.773452436923981,
+      "kl_lora": 0.023214329360052945,
+      "share_lora": 0.9938479867579896,
+      "kl_lora_learned": 0.06353229973465205,
+      "share_lora_learned": 0.9831633495329168,
+      "kl_story": 4.229864311218262,
+      "share_story": -0.12095339266190308
+    },
+    {
+      "group": "everyday_prompts",
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "kl_unsteered": 1.7199262082576752,
+      "kl_lora_turn": 0.03321256637573242,
+      "share_lora_turn": 0.9806895399254497
+    }
+  ],
+  "per_text": [
+    {
+      "group": "test_stories",
+      "text": 0,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.46598154306411743,
+      "lora": 0.0011175087420269847,
+      "lora_learned": 0.002079049590975046,
+      "story": 0.5422009825706482
+    },
+    {
+      "group": "test_stories",
+      "text": 0,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.39679643511772156,
+      "lora_turn": 0.001160292886197567
+    },
+    {
+      "group": "test_stories",
+      "text": 0,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 2.0023553371429443,
+      "lora": 0.002917502075433731,
+      "lora_learned": 0.009790953248739243,
+      "story": 2.086301326751709
+    },
+    {
+      "group": "test_stories",
+      "text": 0,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.703263759613037,
+      "lora_turn": 0.0029717141296714544
+    },
+    {
+      "group": "test_stories",
+      "text": 0,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 7.752213478088379,
+      "lora": 0.010659977793693542,
+      "lora_learned": 0.041389819234609604,
+      "story": 7.125607013702393
+    },
+    {
+      "group": "test_stories",
+      "text": 0,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 7.055706977844238,
+      "lora_turn": 0.014907857403159142
+    },
+    {
+      "group": "test_stories",
+      "text": 0,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.412958025932312,
+      "lora": 0.0012354834470897913,
+      "lora_learned": 0.0025897712912410498,
+      "story": 0.487070232629776
+    },
+    {
+      "group": "test_stories",
+      "text": 0,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.3388499319553375,
+      "lora_turn": 0.0013312014052644372
+    },
+    {
+      "group": "test_stories",
+      "text": 0,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.6800343990325928,
+      "lora": 0.0027152588590979576,
+      "lora_learned": 0.009986256249248981,
+      "story": 1.7247390747070312
+    },
+    {
+      "group": "test_stories",
+      "text": 0,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.4502145051956177,
+      "lora_turn": 0.002497351262718439
+    },
+    {
+      "group": "test_stories",
+      "text": 0,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 5.148446559906006,
+      "lora": 0.011853743344545364,
+      "lora_learned": 0.029929742217063904,
+      "story": 4.548861026763916
+    },
+    {
+      "group": "test_stories",
+      "text": 0,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 4.506117343902588,
+      "lora_turn": 0.00842353980988264
+    },
+    {
+      "group": "test_stories",
+      "text": 1,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.5035349130630493,
+      "lora": 0.0014789901906624436,
+      "lora_learned": 0.004300474189221859,
+      "story": 0.5843364596366882
+    },
+    {
+      "group": "test_stories",
+      "text": 1,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.4422900676727295,
+      "lora_turn": 0.0021849540062248707
+    },
+    {
+      "group": "test_stories",
+      "text": 1,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.973351240158081,
+      "lora": 0.0037763004656881094,
+      "lora_learned": 0.01512963231652975,
+      "story": 2.196972370147705
+    },
+    {
+      "group": "test_stories",
+      "text": 1,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.7673622369766235,
+      "lora_turn": 0.005851793102920055
+    },
+    {
+      "group": "test_stories",
+      "text": 1,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 6.588984966278076,
+      "lora": 0.0116243502125144,
+      "lora_learned": 0.08121718466281891,
+      "story": 6.760587692260742
+    },
+    {
+      "group": "test_stories",
+      "text": 1,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 5.943700790405273,
+      "lora_turn": 0.02116749994456768
+    },
+    {
+      "group": "test_stories",
+      "text": 1,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.4716705083847046,
+      "lora": 0.0014337488682940602,
+      "lora_learned": 0.0038951209280639887,
+      "story": 0.5497077703475952
+    },
+    {
+      "group": "test_stories",
+      "text": 1,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.4008401036262512,
+      "lora_turn": 0.0018920039292424917
+    },
+    {
+      "group": "test_stories",
+      "text": 1,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.668700098991394,
+      "lora": 0.005155534483492374,
+      "lora_learned": 0.022606931626796722,
+      "story": 1.8075217008590698
+    },
+    {
+      "group": "test_stories",
+      "text": 1,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.4695950746536255,
+      "lora_turn": 0.008204486221075058
+    },
+    {
+      "group": "test_stories",
+      "text": 1,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 4.781414985656738,
+      "lora": 0.011780724860727787,
+      "lora_learned": 0.04995958134531975,
+      "story": 4.519683837890625
+    },
+    {
+      "group": "test_stories",
+      "text": 1,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 4.2990288734436035,
+      "lora_turn": 0.014555715955793858
+    },
+    {
+      "group": "test_stories",
+      "text": 2,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.4843798577785492,
+      "lora": 0.001132152508944273,
+      "lora_learned": 0.0017859868239611387,
+      "story": 0.5573529601097107
+    },
+    {
+      "group": "test_stories",
+      "text": 2,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.40576767921447754,
+      "lora_turn": 0.0011768289841711521
+    },
+    {
+      "group": "test_stories",
+      "text": 2,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.9047178030014038,
+      "lora": 0.0020415550097823143,
+      "lora_learned": 0.006058697123080492,
+      "story": 2.149304151535034
+    },
+    {
+      "group": "test_stories",
+      "text": 2,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.6547940969467163,
+      "lora_turn": 0.002304502297192812
+    },
+    {
+      "group": "test_stories",
+      "text": 2,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 5.879268646240234,
+      "lora": 0.010228227823972702,
+      "lora_learned": 0.043574459850788116,
+      "story": 6.335559844970703
+    },
+    {
+      "group": "test_stories",
+      "text": 2,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 5.1384501457214355,
+      "lora_turn": 0.01130081806331873
+    },
+    {
+      "group": "test_stories",
+      "text": 2,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.35519474744796753,
+      "lora": 0.0011873376788571477,
+      "lora_learned": 0.0021013503428548574,
+      "story": 0.4769913852214813
+    },
+    {
+      "group": "test_stories",
+      "text": 2,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.27874529361724854,
+      "lora_turn": 0.0011121226707473397
+    },
+    {
+      "group": "test_stories",
+      "text": 2,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.390710473060608,
+      "lora": 0.002196959685534239,
+      "lora_learned": 0.0062974486500024796,
+      "story": 1.6839349269866943
+    },
+    {
+      "group": "test_stories",
+      "text": 2,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.1595014333724976,
+      "lora_turn": 0.002255223458632827
+    },
+    {
+      "group": "test_stories",
+      "text": 2,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 3.983689308166504,
+      "lora": 0.010254103690385818,
+      "lora_learned": 0.025774318724870682,
+      "story": 4.130532741546631
+    },
+    {
+      "group": "test_stories",
+      "text": 2,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 3.434260606765747,
+      "lora_turn": 0.006984609179198742
+    },
+    {
+      "group": "test_stories",
+      "text": 3,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.49790990352630615,
+      "lora": 0.0011225877096876502,
+      "lora_learned": 0.0024255963508039713,
+      "story": 0.6491495370864868
+    },
+    {
+      "group": "test_stories",
+      "text": 3,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.426004022359848,
+      "lora_turn": 0.0013944096863269806
+    },
+    {
+      "group": "test_stories",
+      "text": 3,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 2.3182904720306396,
+      "lora": 0.002251600380986929,
+      "lora_learned": 0.007919696159660816,
+      "story": 2.627587080001831
+    },
+    {
+      "group": "test_stories",
+      "text": 3,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 2.039463520050049,
+      "lora_turn": 0.002133637201040983
+    },
+    {
+      "group": "test_stories",
+      "text": 3,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 7.537826061248779,
+      "lora": 0.009784595109522343,
+      "lora_learned": 0.0403575673699379,
+      "story": 7.574588775634766
+    },
+    {
+      "group": "test_stories",
+      "text": 3,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 6.807138442993164,
+      "lora_turn": 0.009347622282803059
+    },
+    {
+      "group": "test_stories",
+      "text": 3,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.4595471918582916,
+      "lora": 0.0013231150805950165,
+      "lora_learned": 0.0025683948770165443,
+      "story": 0.5078363418579102
+    },
+    {
+      "group": "test_stories",
+      "text": 3,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.3929300010204315,
+      "lora_turn": 0.0011682285694405437
+    },
+    {
+      "group": "test_stories",
+      "text": 3,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.5562844276428223,
+      "lora": 0.002480533439666033,
+      "lora_learned": 0.00804542750120163,
+      "story": 1.629784345626831
+    },
+    {
+      "group": "test_stories",
+      "text": 3,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.3544236421585083,
+      "lora_turn": 0.0022911967243999243
+    },
+    {
+      "group": "test_stories",
+      "text": 3,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 5.974470615386963,
+      "lora": 0.012907263822853565,
+      "lora_learned": 0.03919312730431557,
+      "story": 5.20567512512207
+    },
+    {
+      "group": "test_stories",
+      "text": 3,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 5.36652135848999,
+      "lora_turn": 0.008125841617584229
+    },
+    {
+      "group": "test_stories",
+      "text": 4,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.5058839321136475,
+      "lora": 0.001179235172457993,
+      "lora_learned": 0.0016635289648547769,
+      "story": 0.5339850783348083
+    },
+    {
+      "group": "test_stories",
+      "text": 4,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.43776071071624756,
+      "lora_turn": 0.00113558245357126
+    },
+    {
+      "group": "test_stories",
+      "text": 4,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 2.2381865978240967,
+      "lora": 0.001867372659035027,
+      "lora_learned": 0.005333150736987591,
+      "story": 2.2314045429229736
+    },
+    {
+      "group": "test_stories",
+      "text": 4,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.9597039222717285,
+      "lora_turn": 0.0027056292165070772
+    },
+    {
+      "group": "test_stories",
+      "text": 4,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 7.760986328125,
+      "lora": 0.011370057240128517,
+      "lora_learned": 0.04998030886054039,
+      "story": 7.24663782119751
+    },
+    {
+      "group": "test_stories",
+      "text": 4,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 7.190889835357666,
+      "lora_turn": 0.013198880478739738
+    },
+    {
+      "group": "test_stories",
+      "text": 4,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.4568166136741638,
+      "lora": 0.0011518128449097276,
+      "lora_learned": 0.0019878207240253687,
+      "story": 0.49715134501457214
+    },
+    {
+      "group": "test_stories",
+      "text": 4,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.38624653220176697,
+      "lora_turn": 0.0012755704810842872
+    },
+    {
+      "group": "test_stories",
+      "text": 4,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.6324734687805176,
+      "lora": 0.0024022466968744993,
+      "lora_learned": 0.0053215534426271915,
+      "story": 1.6438795328140259
+    },
+    {
+      "group": "test_stories",
+      "text": 4,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.4133098125457764,
+      "lora_turn": 0.0023894438054412603
+    },
+    {
+      "group": "test_stories",
+      "text": 4,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 5.20243501663208,
+      "lora": 0.012631529942154884,
+      "lora_learned": 0.0315423347055912,
+      "story": 4.557478904724121
+    },
+    {
+      "group": "test_stories",
+      "text": 4,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 4.631361961364746,
+      "lora_turn": 0.008582042530179024
+    },
+    {
+      "group": "test_stories",
+      "text": 5,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.46810439229011536,
+      "lora": 0.001169421593658626,
+      "lora_learned": 0.002007316565141082,
+      "story": 0.5392348766326904
+    },
+    {
+      "group": "test_stories",
+      "text": 5,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.4020056426525116,
+      "lora_turn": 0.001293789828196168
+    },
+    {
+      "group": "test_stories",
+      "text": 5,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 2.2616779804229736,
+      "lora": 0.0025552758015692234,
+      "lora_learned": 0.009941047057509422,
+      "story": 2.3999481201171875
+    },
+    {
+      "group": "test_stories",
+      "text": 5,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 2.0169923305511475,
+      "lora_turn": 0.0030766220297664404
+    },
+    {
+      "group": "test_stories",
+      "text": 5,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 6.6068501472473145,
+      "lora": 0.013513149693608284,
+      "lora_learned": 0.12303782999515533,
+      "story": 6.967012882232666
+    },
+    {
+      "group": "test_stories",
+      "text": 5,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 5.968381404876709,
+      "lora_turn": 0.017379608005285263
+    },
+    {
+      "group": "test_stories",
+      "text": 5,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.4863000810146332,
+      "lora": 0.0014525199076160789,
+      "lora_learned": 0.002478000707924366,
+      "story": 0.5227094292640686
+    },
+    {
+      "group": "test_stories",
+      "text": 5,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.4106190800666809,
+      "lora_turn": 0.0012168670073151588
+    },
+    {
+      "group": "test_stories",
+      "text": 5,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.6726680994033813,
+      "lora": 0.002967270789667964,
+      "lora_learned": 0.01165531761944294,
+      "story": 1.741440773010254
+    },
+    {
+      "group": "test_stories",
+      "text": 5,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.4431040287017822,
+      "lora_turn": 0.0030237026512622833
+    },
+    {
+      "group": "test_stories",
+      "text": 5,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 5.179646968841553,
+      "lora": 0.012610556557774544,
+      "lora_learned": 0.0847887471318245,
+      "story": 4.7881059646606445
+    },
+    {
+      "group": "test_stories",
+      "text": 5,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 4.59590482711792,
+      "lora_turn": 0.011803481727838516
+    },
+    {
+      "group": "test_stories",
+      "text": 6,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.48793506622314453,
+      "lora": 0.0011879460653290153,
+      "lora_learned": 0.0020459953229874372,
+      "story": 0.6066946983337402
+    },
+    {
+      "group": "test_stories",
+      "text": 6,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.4121013581752777,
+      "lora_turn": 0.0012442945735529065
+    },
+    {
+      "group": "test_stories",
+      "text": 6,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 2.0819151401519775,
+      "lora": 0.0025899922475218773,
+      "lora_learned": 0.006808814592659473,
+      "story": 2.5151870250701904
+    },
+    {
+      "group": "test_stories",
+      "text": 6,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.8506923913955688,
+      "lora_turn": 0.0029544387944042683
+    },
+    {
+      "group": "test_stories",
+      "text": 6,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 6.244929790496826,
+      "lora": 0.010822474956512451,
+      "lora_learned": 0.03814665973186493,
+      "story": 6.508753776550293
+    },
+    {
+      "group": "test_stories",
+      "text": 6,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 5.539854526519775,
+      "lora_turn": 0.00945855863392353
+    },
+    {
+      "group": "test_stories",
+      "text": 6,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.45434141159057617,
+      "lora": 0.0012943517649546266,
+      "lora_learned": 0.0023226698394864798,
+      "story": 0.5431402921676636
+    },
+    {
+      "group": "test_stories",
+      "text": 6,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.37554800510406494,
+      "lora_turn": 0.001227141940034926
+    },
+    {
+      "group": "test_stories",
+      "text": 6,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.8086141347885132,
+      "lora": 0.0031089934054762125,
+      "lora_learned": 0.0063245599158108234,
+      "story": 1.8446071147918701
+    },
+    {
+      "group": "test_stories",
+      "text": 6,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.5680923461914062,
+      "lora_turn": 0.0025735346134752035
+    },
+    {
+      "group": "test_stories",
+      "text": 6,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 5.015134334564209,
+      "lora": 0.010587393306195736,
+      "lora_learned": 0.027848973870277405,
+      "story": 4.442707538604736
+    },
+    {
+      "group": "test_stories",
+      "text": 6,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 4.485507488250732,
+      "lora_turn": 0.00843906868249178
+    },
+    {
+      "group": "test_stories",
+      "text": 7,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.49991437792778015,
+      "lora": 0.0013043945655226707,
+      "lora_learned": 0.002146224258467555,
+      "story": 0.6185564398765564
+    },
+    {
+      "group": "test_stories",
+      "text": 7,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.4271033704280853,
+      "lora_turn": 0.001184882945381105
+    },
+    {
+      "group": "test_stories",
+      "text": 7,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.9121098518371582,
+      "lora": 0.002291944343596697,
+      "lora_learned": 0.005234827287495136,
+      "story": 2.152236223220825
+    },
+    {
+      "group": "test_stories",
+      "text": 7,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.6432758569717407,
+      "lora_turn": 0.0025544464588165283
+    },
+    {
+      "group": "test_stories",
+      "text": 7,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 7.185203552246094,
+      "lora": 0.011374945752322674,
+      "lora_learned": 0.03728930279612541,
+      "story": 6.902502059936523
+    },
+    {
+      "group": "test_stories",
+      "text": 7,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 6.42579460144043,
+      "lora_turn": 0.008741579949855804
+    },
+    {
+      "group": "test_stories",
+      "text": 7,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.3681812286376953,
+      "lora": 0.0010584607953205705,
+      "lora_learned": 0.0018783090636134148,
+      "story": 0.47098326683044434
+    },
+    {
+      "group": "test_stories",
+      "text": 7,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.29982253909111023,
+      "lora_turn": 0.0012471359223127365
+    },
+    {
+      "group": "test_stories",
+      "text": 7,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.3365236520767212,
+      "lora": 0.00256986147724092,
+      "lora_learned": 0.006073398515582085,
+      "story": 1.6222026348114014
+    },
+    {
+      "group": "test_stories",
+      "text": 7,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.1053723096847534,
+      "lora_turn": 0.0021973687689751387
+    },
+    {
+      "group": "test_stories",
+      "text": 7,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 4.683385372161865,
+      "lora": 0.012220376171171665,
+      "lora_learned": 0.028834186494350433,
+      "story": 4.556962013244629
+    },
+    {
+      "group": "test_stories",
+      "text": 7,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 3.9671998023986816,
+      "lora_turn": 0.00825501699000597
+    },
+    {
+      "group": "test_stories",
+      "text": 8,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.506242573261261,
+      "lora": 0.0013041538186371326,
+      "lora_learned": 0.0033762697130441666,
+      "story": 0.5541476607322693
+    },
+    {
+      "group": "test_stories",
+      "text": 8,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.44167423248291016,
+      "lora_turn": 0.0012188743567094207
+    },
+    {
+      "group": "test_stories",
+      "text": 8,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 2.038667917251587,
+      "lora": 0.003077621338889003,
+      "lora_learned": 0.015566647052764893,
+      "story": 2.2784900665283203
+    },
+    {
+      "group": "test_stories",
+      "text": 8,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.7923851013183594,
+      "lora_turn": 0.0037556553725153208
+    },
+    {
+      "group": "test_stories",
+      "text": 8,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 6.857283115386963,
+      "lora": 0.013546469621360302,
+      "lora_learned": 0.07721784710884094,
+      "story": 7.086452960968018
+    },
+    {
+      "group": "test_stories",
+      "text": 8,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 6.182237148284912,
+      "lora_turn": 0.01599169336259365
+    },
+    {
+      "group": "test_stories",
+      "text": 8,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.45572757720947266,
+      "lora": 0.0015057799173519015,
+      "lora_learned": 0.002800807822495699,
+      "story": 0.5255805253982544
+    },
+    {
+      "group": "test_stories",
+      "text": 8,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.3914535343647003,
+      "lora_turn": 0.0013996604830026627
+    },
+    {
+      "group": "test_stories",
+      "text": 8,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.6510361433029175,
+      "lora": 0.003035471774637699,
+      "lora_learned": 0.011310148052871227,
+      "story": 1.7267471551895142
+    },
+    {
+      "group": "test_stories",
+      "text": 8,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.4382193088531494,
+      "lora_turn": 0.0029104487039148808
+    },
+    {
+      "group": "test_stories",
+      "text": 8,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 5.30331563949585,
+      "lora": 0.011855470016598701,
+      "lora_learned": 0.04575994983315468,
+      "story": 4.810621738433838
+    },
+    {
+      "group": "test_stories",
+      "text": 8,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 4.751537322998047,
+      "lora_turn": 0.009953546337783337
+    },
+    {
+      "group": "test_stories",
+      "text": 9,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.4055221974849701,
+      "lora": 0.0011412944877520204,
+      "lora_learned": 0.0023238861467689276,
+      "story": 0.5087108016014099
+    },
+    {
+      "group": "test_stories",
+      "text": 9,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.34343817830085754,
+      "lora_turn": 0.0012019907590001822
+    },
+    {
+      "group": "test_stories",
+      "text": 9,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.7635934352874756,
+      "lora": 0.002348351990804076,
+      "lora_learned": 0.008114811033010483,
+      "story": 1.9671516418457031
+    },
+    {
+      "group": "test_stories",
+      "text": 9,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.4693334102630615,
+      "lora_turn": 0.00310835731215775
+    },
+    {
+      "group": "test_stories",
+      "text": 9,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 7.076969623565674,
+      "lora": 0.009691411629319191,
+      "lora_learned": 0.025644833222031593,
+      "story": 7.19743537902832
+    },
+    {
+      "group": "test_stories",
+      "text": 9,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 6.365740776062012,
+      "lora_turn": 0.01099003478884697
+    },
+    {
+      "group": "test_stories",
+      "text": 9,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.3831055462360382,
+      "lora": 0.0011372785083949566,
+      "lora_learned": 0.0025109376292675734,
+      "story": 0.5015636086463928
+    },
+    {
+      "group": "test_stories",
+      "text": 9,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.31674525141716003,
+      "lora_turn": 0.0014608472120016813
+    },
+    {
+      "group": "test_stories",
+      "text": 9,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.519139289855957,
+      "lora": 0.0023668762296438217,
+      "lora_learned": 0.006577697582542896,
+      "story": 1.6884398460388184
+    },
+    {
+      "group": "test_stories",
+      "text": 9,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.3296500444412231,
+      "lora_turn": 0.0028158759232610464
+    },
+    {
+      "group": "test_stories",
+      "text": 9,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 5.319465160369873,
+      "lora": 0.011113679967820644,
+      "lora_learned": 0.02345225214958191,
+      "story": 4.730685710906982
+    },
+    {
+      "group": "test_stories",
+      "text": 9,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 4.720170021057129,
+      "lora_turn": 0.00840701162815094
+    },
+    {
+      "group": "test_stories",
+      "text": 10,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.4648057818412781,
+      "lora": 0.001180864404886961,
+      "lora_learned": 0.0022128706332296133,
+      "story": 0.5880034565925598
+    },
+    {
+      "group": "test_stories",
+      "text": 10,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.40135738253593445,
+      "lora_turn": 0.001339880283921957
+    },
+    {
+      "group": "test_stories",
+      "text": 10,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.97447669506073,
+      "lora": 0.0025213798508048058,
+      "lora_learned": 0.006190510932356119,
+      "story": 2.229375123977661
+    },
+    {
+      "group": "test_stories",
+      "text": 10,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.7607080936431885,
+      "lora_turn": 0.0021703869570046663
+    },
+    {
+      "group": "test_stories",
+      "text": 10,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 6.997605800628662,
+      "lora": 0.010662466287612915,
+      "lora_learned": 0.03772491589188576,
+      "story": 6.906867980957031
+    },
+    {
+      "group": "test_stories",
+      "text": 10,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 6.438785076141357,
+      "lora_turn": 0.0142437182366848
+    },
+    {
+      "group": "test_stories",
+      "text": 10,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.4598090648651123,
+      "lora": 0.0013429359532892704,
+      "lora_learned": 0.002554478822275996,
+      "story": 0.5215559601783752
+    },
+    {
+      "group": "test_stories",
+      "text": 10,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.37194499373435974,
+      "lora_turn": 0.0012143446365371346
+    },
+    {
+      "group": "test_stories",
+      "text": 10,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.685857892036438,
+      "lora": 0.0028436779975891113,
+      "lora_learned": 0.007602077908813953,
+      "story": 1.73726487159729
+    },
+    {
+      "group": "test_stories",
+      "text": 10,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.430836796760559,
+      "lora_turn": 0.0030455526430159807
+    },
+    {
+      "group": "test_stories",
+      "text": 10,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 5.2819743156433105,
+      "lora": 0.010979300364851952,
+      "lora_learned": 0.026848727837204933,
+      "story": 4.7598676681518555
+    },
+    {
+      "group": "test_stories",
+      "text": 10,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 4.779648780822754,
+      "lora_turn": 0.007168980780988932
+    },
+    {
+      "group": "test_stories",
+      "text": 11,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.44338464736938477,
+      "lora": 0.001178255071863532,
+      "lora_learned": 0.001625658362172544,
+      "story": 0.6127849221229553
+    },
+    {
+      "group": "test_stories",
+      "text": 11,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.38753747940063477,
+      "lora_turn": 0.001143941073678434
+    },
+    {
+      "group": "test_stories",
+      "text": 11,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.4870023727416992,
+      "lora": 0.0020609779749065638,
+      "lora_learned": 0.005017522722482681,
+      "story": 1.8396198749542236
+    },
+    {
+      "group": "test_stories",
+      "text": 11,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.3186711072921753,
+      "lora_turn": 0.00210596714168787
+    },
+    {
+      "group": "test_stories",
+      "text": 11,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 5.4781575202941895,
+      "lora": 0.009323840029537678,
+      "lora_learned": 0.03361468389630318,
+      "story": 6.300213813781738
+    },
+    {
+      "group": "test_stories",
+      "text": 11,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 4.945530414581299,
+      "lora_turn": 0.009424126707017422
+    },
+    {
+      "group": "test_stories",
+      "text": 11,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.4409412443637848,
+      "lora": 0.001090124249458313,
+      "lora_learned": 0.00205228291451931,
+      "story": 0.5275234580039978
+    },
+    {
+      "group": "test_stories",
+      "text": 11,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.36868858337402344,
+      "lora_turn": 0.0010996314231306314
+    },
+    {
+      "group": "test_stories",
+      "text": 11,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.5600087642669678,
+      "lora": 0.0022871338296681643,
+      "lora_learned": 0.008736659772694111,
+      "story": 1.7002956867218018
+    },
+    {
+      "group": "test_stories",
+      "text": 11,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.341423749923706,
+      "lora_turn": 0.0021030709613114595
+    },
+    {
+      "group": "test_stories",
+      "text": 11,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 4.634506702423096,
+      "lora": 0.011031365022063255,
+      "lora_learned": 0.029412701725959778,
+      "story": 4.4235005378723145
+    },
+    {
+      "group": "test_stories",
+      "text": 11,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 4.089840888977051,
+      "lora_turn": 0.007502994034439325
+    },
+    {
+      "group": "test_stories",
+      "text": 12,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.4846320152282715,
+      "lora": 0.0011689497623592615,
+      "lora_learned": 0.0020079545211046934,
+      "story": 0.6479991674423218
+    },
+    {
+      "group": "test_stories",
+      "text": 12,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.43598702549934387,
+      "lora_turn": 0.001274428446777165
+    },
+    {
+      "group": "test_stories",
+      "text": 12,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.7639209032058716,
+      "lora": 0.0024406975135207176,
+      "lora_learned": 0.006066401954740286,
+      "story": 2.1479480266571045
+    },
+    {
+      "group": "test_stories",
+      "text": 12,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.5819178819656372,
+      "lora_turn": 0.00212434702552855
+    },
+    {
+      "group": "test_stories",
+      "text": 12,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 5.978111267089844,
+      "lora": 0.00893864780664444,
+      "lora_learned": 0.051050230860710144,
+      "story": 6.547279357910156
+    },
+    {
+      "group": "test_stories",
+      "text": 12,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 5.419910907745361,
+      "lora_turn": 0.010803217999637127
+    },
+    {
+      "group": "test_stories",
+      "text": 12,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.5400722026824951,
+      "lora": 0.0011740707559511065,
+      "lora_learned": 0.0024449648335576057,
+      "story": 0.6071638464927673
+    },
+    {
+      "group": "test_stories",
+      "text": 12,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.4626256227493286,
+      "lora_turn": 0.001258418313227594
+    },
+    {
+      "group": "test_stories",
+      "text": 12,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.910561442375183,
+      "lora": 0.0027104730252176523,
+      "lora_learned": 0.006663967855274677,
+      "story": 1.9586454629898071
+    },
+    {
+      "group": "test_stories",
+      "text": 12,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.6633493900299072,
+      "lora_turn": 0.002476104535162449
+    },
+    {
+      "group": "test_stories",
+      "text": 12,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 5.357630252838135,
+      "lora": 0.012311393395066261,
+      "lora_learned": 0.02715400606393814,
+      "story": 4.790164470672607
+    },
+    {
+      "group": "test_stories",
+      "text": 12,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 4.848581314086914,
+      "lora_turn": 0.0073089259676635265
+    },
+    {
+      "group": "test_stories",
+      "text": 13,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.5807849168777466,
+      "lora": 0.0012480673613026738,
+      "lora_learned": 0.003033254062756896,
+      "story": 0.6744892597198486
+    },
+    {
+      "group": "test_stories",
+      "text": 13,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.515713095664978,
+      "lora_turn": 0.0012974292039871216
+    },
+    {
+      "group": "test_stories",
+      "text": 13,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.979467511177063,
+      "lora": 0.002189876278862357,
+      "lora_learned": 0.008015370927751064,
+      "story": 2.076920509338379
+    },
+    {
+      "group": "test_stories",
+      "text": 13,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.766510009765625,
+      "lora_turn": 0.0026448224671185017
+    },
+    {
+      "group": "test_stories",
+      "text": 13,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 7.9696149826049805,
+      "lora": 0.011215556412935257,
+      "lora_learned": 0.06032661721110344,
+      "story": 7.513589859008789
+    },
+    {
+      "group": "test_stories",
+      "text": 13,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 7.4593000411987305,
+      "lora_turn": 0.011853385716676712
+    },
+    {
+      "group": "test_stories",
+      "text": 13,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.4267815947532654,
+      "lora": 0.0012228279374539852,
+      "lora_learned": 0.002808978548273444,
+      "story": 0.5568982362747192
+    },
+    {
+      "group": "test_stories",
+      "text": 13,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.3534691035747528,
+      "lora_turn": 0.0012265808181837201
+    },
+    {
+      "group": "test_stories",
+      "text": 13,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.5596632957458496,
+      "lora": 0.002440075157210231,
+      "lora_learned": 0.00952176097780466,
+      "story": 1.769223690032959
+    },
+    {
+      "group": "test_stories",
+      "text": 13,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.3558510541915894,
+      "lora_turn": 0.0025146491825580597
+    },
+    {
+      "group": "test_stories",
+      "text": 13,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 4.765842914581299,
+      "lora": 0.011445891112089157,
+      "lora_learned": 0.036429133266210556,
+      "story": 4.513576507568359
+    },
+    {
+      "group": "test_stories",
+      "text": 13,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 4.267187595367432,
+      "lora_turn": 0.007579128723591566
+    },
+    {
+      "group": "test_stories",
+      "text": 14,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.5536007881164551,
+      "lora": 0.0011486642761155963,
+      "lora_learned": 0.0020298899617046118,
+      "story": 0.671617865562439
+    },
+    {
+      "group": "test_stories",
+      "text": 14,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.4952336549758911,
+      "lora_turn": 0.001097715925425291
+    },
+    {
+      "group": "test_stories",
+      "text": 14,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 2.0916969776153564,
+      "lora": 0.002199233276769519,
+      "lora_learned": 0.007252494804561138,
+      "story": 2.3787519931793213
+    },
+    {
+      "group": "test_stories",
+      "text": 14,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.8645262718200684,
+      "lora_turn": 0.002632921328768134
+    },
+    {
+      "group": "test_stories",
+      "text": 14,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 7.936209678649902,
+      "lora": 0.012812554836273193,
+      "lora_learned": 0.04587774723768234,
+      "story": 7.465832233428955
+    },
+    {
+      "group": "test_stories",
+      "text": 14,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 7.341857433319092,
+      "lora_turn": 0.011762830428779125
+    },
+    {
+      "group": "test_stories",
+      "text": 14,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.4810442328453064,
+      "lora": 0.001052716514095664,
+      "lora_learned": 0.002239188179373741,
+      "story": 0.5496059656143188
+    },
+    {
+      "group": "test_stories",
+      "text": 14,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.39745527505874634,
+      "lora_turn": 0.001187015208415687
+    },
+    {
+      "group": "test_stories",
+      "text": 14,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.622965931892395,
+      "lora": 0.002464018762111664,
+      "lora_learned": 0.007323263678699732,
+      "story": 1.7153822183609009
+    },
+    {
+      "group": "test_stories",
+      "text": 14,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.3663920164108276,
+      "lora_turn": 0.00224266923032701
+    },
+    {
+      "group": "test_stories",
+      "text": 14,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 4.6809892654418945,
+      "lora": 0.011049446649849415,
+      "lora_learned": 0.029518553987145424,
+      "story": 4.2701029777526855
+    },
+    {
+      "group": "test_stories",
+      "text": 14,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 4.149182319641113,
+      "lora_turn": 0.005432214587926865
+    },
+    {
+      "group": "test_stories",
+      "text": 15,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.5653741359710693,
+      "lora": 0.0011602655285969377,
+      "lora_learned": 0.002043944550678134,
+      "story": 0.6504531502723694
+    },
+    {
+      "group": "test_stories",
+      "text": 15,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.5024814605712891,
+      "lora_turn": 0.0012253461172804236
+    },
+    {
+      "group": "test_stories",
+      "text": 15,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 2.0249886512756348,
+      "lora": 0.0020882864482700825,
+      "lora_learned": 0.005584705155342817,
+      "story": 2.265831232070923
+    },
+    {
+      "group": "test_stories",
+      "text": 15,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.7960846424102783,
+      "lora_turn": 0.0024450260680168867
+    },
+    {
+      "group": "test_stories",
+      "text": 15,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 6.8801774978637695,
+      "lora": 0.012158642522990704,
+      "lora_learned": 0.04537666589021683,
+      "story": 7.112964630126953
+    },
+    {
+      "group": "test_stories",
+      "text": 15,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 6.316971778869629,
+      "lora_turn": 0.008870518766343594
+    },
+    {
+      "group": "test_stories",
+      "text": 15,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.4026212990283966,
+      "lora": 0.0011106793535873294,
+      "lora_learned": 0.0020008799619972706,
+      "story": 0.4970061779022217
+    },
+    {
+      "group": "test_stories",
+      "text": 15,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.320120632648468,
+      "lora_turn": 0.0011159501736983657
+    },
+    {
+      "group": "test_stories",
+      "text": 15,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.4604486227035522,
+      "lora": 0.002662371378391981,
+      "lora_learned": 0.006545388139784336,
+      "story": 1.6408631801605225
+    },
+    {
+      "group": "test_stories",
+      "text": 15,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.2130423784255981,
+      "lora_turn": 0.0018914740066975355
+    },
+    {
+      "group": "test_stories",
+      "text": 15,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 4.94509744644165,
+      "lora": 0.01254291646182537,
+      "lora_learned": 0.03693920746445656,
+      "story": 4.567226409912109
+    },
+    {
+      "group": "test_stories",
+      "text": 15,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 4.433801651000977,
+      "lora_turn": 0.006609019357711077
+    },
+    {
+      "group": "test_stories",
+      "text": 16,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.5097744464874268,
+      "lora": 0.0011317076859995723,
+      "lora_learned": 0.0020291402470320463,
+      "story": 0.6729568839073181
+    },
+    {
+      "group": "test_stories",
+      "text": 16,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.4580797553062439,
+      "lora_turn": 0.0011238460429012775
+    },
+    {
+      "group": "test_stories",
+      "text": 16,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.7779735326766968,
+      "lora": 0.0024535611737519503,
+      "lora_learned": 0.005442042835056782,
+      "story": 2.2070846557617188
+    },
+    {
+      "group": "test_stories",
+      "text": 16,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.6003694534301758,
+      "lora_turn": 0.00222866702824831
+    },
+    {
+      "group": "test_stories",
+      "text": 16,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 6.046631336212158,
+      "lora": 0.010430140420794487,
+      "lora_learned": 0.04988621175289154,
+      "story": 6.620628833770752
+    },
+    {
+      "group": "test_stories",
+      "text": 16,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 5.487340450286865,
+      "lora_turn": 0.01202593743801117
+    },
+    {
+      "group": "test_stories",
+      "text": 16,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.5337425470352173,
+      "lora": 0.0012589487014338374,
+      "lora_learned": 0.0023675907868891954,
+      "story": 0.614914059638977
+    },
+    {
+      "group": "test_stories",
+      "text": 16,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.45395922660827637,
+      "lora_turn": 0.001341283437795937
+    },
+    {
+      "group": "test_stories",
+      "text": 16,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.8339488506317139,
+      "lora": 0.003053831635043025,
+      "lora_learned": 0.008862688206136227,
+      "story": 1.9454572200775146
+    },
+    {
+      "group": "test_stories",
+      "text": 16,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.5992765426635742,
+      "lora_turn": 0.0028145865071564913
+    },
+    {
+      "group": "test_stories",
+      "text": 16,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 5.167307376861572,
+      "lora": 0.012843910604715347,
+      "lora_learned": 0.03514629229903221,
+      "story": 4.7624430656433105
+    },
+    {
+      "group": "test_stories",
+      "text": 16,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 4.653377532958984,
+      "lora_turn": 0.009674707427620888
+    },
+    {
+      "group": "test_stories",
+      "text": 17,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.366346150636673,
+      "lora": 0.001072543440386653,
+      "lora_learned": 0.0018060043221339583,
+      "story": 0.5130031704902649
+    },
+    {
+      "group": "test_stories",
+      "text": 17,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.3156033456325531,
+      "lora_turn": 0.0012001232244074345
+    },
+    {
+      "group": "test_stories",
+      "text": 17,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.4689934253692627,
+      "lora": 0.001978708663955331,
+      "lora_learned": 0.006086873356252909,
+      "story": 1.850269079208374
+    },
+    {
+      "group": "test_stories",
+      "text": 17,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.2975893020629883,
+      "lora_turn": 0.0030312559101730585
+    },
+    {
+      "group": "test_stories",
+      "text": 17,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 5.594546794891357,
+      "lora": 0.010237845592200756,
+      "lora_learned": 0.05293382704257965,
+      "story": 6.286501407623291
+    },
+    {
+      "group": "test_stories",
+      "text": 17,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 5.117378234863281,
+      "lora_turn": 0.014410058967769146
+    },
+    {
+      "group": "test_stories",
+      "text": 17,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.40215370059013367,
+      "lora": 0.0010247573954984546,
+      "lora_learned": 0.0022777135018259287,
+      "story": 0.49684426188468933
+    },
+    {
+      "group": "test_stories",
+      "text": 17,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.33496829867362976,
+      "lora_turn": 0.0012890665093436837
+    },
+    {
+      "group": "test_stories",
+      "text": 17,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.6347014904022217,
+      "lora": 0.002414866117760539,
+      "lora_learned": 0.006762674544006586,
+      "story": 1.6908303499221802
+    },
+    {
+      "group": "test_stories",
+      "text": 17,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.3832554817199707,
+      "lora_turn": 0.0029698829166591167
+    },
+    {
+      "group": "test_stories",
+      "text": 17,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 4.7831525802612305,
+      "lora": 0.008635048754513264,
+      "lora_learned": 0.03292352333664894,
+      "story": 4.431857585906982
+    },
+    {
+      "group": "test_stories",
+      "text": 17,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 4.219910144805908,
+      "lora_turn": 0.008040954358875751
+    },
+    {
+      "group": "test_stories",
+      "text": 18,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.49758392572402954,
+      "lora": 0.0010855753207579255,
+      "lora_learned": 0.0020038317888975143,
+      "story": 0.666662871837616
+    },
+    {
+      "group": "test_stories",
+      "text": 18,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.44792643189430237,
+      "lora_turn": 0.0011071093613281846
+    },
+    {
+      "group": "test_stories",
+      "text": 18,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.9614999294281006,
+      "lora": 0.0022547116968780756,
+      "lora_learned": 0.007546817883849144,
+      "story": 2.2770450115203857
+    },
+    {
+      "group": "test_stories",
+      "text": 18,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.7717785835266113,
+      "lora_turn": 0.0022429530508816242
+    },
+    {
+      "group": "test_stories",
+      "text": 18,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 7.418373107910156,
+      "lora": 0.010528654791414738,
+      "lora_learned": 0.04551663249731064,
+      "story": 7.090533256530762
+    },
+    {
+      "group": "test_stories",
+      "text": 18,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 7.001248836517334,
+      "lora_turn": 0.009181835688650608
+    },
+    {
+      "group": "test_stories",
+      "text": 18,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.4691094160079956,
+      "lora": 0.001152773154899478,
+      "lora_learned": 0.0018988106166943908,
+      "story": 0.5340918898582458
+    },
+    {
+      "group": "test_stories",
+      "text": 18,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.39491140842437744,
+      "lora_turn": 0.0011785159585997462
+    },
+    {
+      "group": "test_stories",
+      "text": 18,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.74374520778656,
+      "lora": 0.002390471054241061,
+      "lora_learned": 0.00764558557420969,
+      "story": 1.8099740743637085
+    },
+    {
+      "group": "test_stories",
+      "text": 18,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.5179823637008667,
+      "lora_turn": 0.0018462660955265164
+    },
+    {
+      "group": "test_stories",
+      "text": 18,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 5.202958106994629,
+      "lora": 0.012139320373535156,
+      "lora_learned": 0.03567170724272728,
+      "story": 4.768616199493408
+    },
+    {
+      "group": "test_stories",
+      "text": 18,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 4.723060131072998,
+      "lora_turn": 0.008514187298715115
+    },
+    {
+      "group": "test_stories",
+      "text": 19,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.475007027387619,
+      "lora": 0.00111569173168391,
+      "lora_learned": 0.0022793360985815525,
+      "story": 0.6038534045219421
+    },
+    {
+      "group": "test_stories",
+      "text": 19,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.4121961295604706,
+      "lora_turn": 0.001700883382000029
+    },
+    {
+      "group": "test_stories",
+      "text": 19,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.7887635231018066,
+      "lora": 0.0020672364626079798,
+      "lora_learned": 0.0053389063104987144,
+      "story": 2.1470980644226074
+    },
+    {
+      "group": "test_stories",
+      "text": 19,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.580648422241211,
+      "lora_turn": 0.003920911345630884
+    },
+    {
+      "group": "test_stories",
+      "text": 19,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 6.010705471038818,
+      "lora": 0.012354020029306412,
+      "lora_learned": 0.0358940064907074,
+      "story": 6.452396869659424
+    },
+    {
+      "group": "test_stories",
+      "text": 19,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 5.36808967590332,
+      "lora_turn": 0.0183712188154459
+    },
+    {
+      "group": "test_stories",
+      "text": 19,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.4353225827217102,
+      "lora": 0.0012195195304229856,
+      "lora_learned": 0.0026940295938402414,
+      "story": 0.5026683211326599
+    },
+    {
+      "group": "test_stories",
+      "text": 19,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.3431340157985687,
+      "lora_turn": 0.0015125819481909275
+    },
+    {
+      "group": "test_stories",
+      "text": 19,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.6540203094482422,
+      "lora": 0.003118525492027402,
+      "lora_learned": 0.01225347351282835,
+      "story": 1.7774615287780762
+    },
+    {
+      "group": "test_stories",
+      "text": 19,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.3695818185806274,
+      "lora_turn": 0.0036778731737285852
+    },
+    {
+      "group": "test_stories",
+      "text": 19,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 4.5452704429626465,
+      "lora": 0.012416461482644081,
+      "lora_learned": 0.05984123423695564,
+      "story": 4.418895244598389
+    },
+    {
+      "group": "test_stories",
+      "text": 19,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 3.9272077083587646,
+      "lora_turn": 0.014251592569053173
+    },
+    {
+      "group": "test_stories",
+      "text": 20,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.45799487829208374,
+      "lora": 0.0012884134193882346,
+      "lora_learned": 0.0028019321616739035,
+      "story": 0.5644846558570862
+    },
+    {
+      "group": "test_stories",
+      "text": 20,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.39214208722114563,
+      "lora_turn": 0.001616833033040166
+    },
+    {
+      "group": "test_stories",
+      "text": 20,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.8499457836151123,
+      "lora": 0.002224057912826538,
+      "lora_learned": 0.008286021649837494,
+      "story": 2.0434303283691406
+    },
+    {
+      "group": "test_stories",
+      "text": 20,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.6553713083267212,
+      "lora_turn": 0.0033088447526097298
+    },
+    {
+      "group": "test_stories",
+      "text": 20,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 6.076082229614258,
+      "lora": 0.009901883080601692,
+      "lora_learned": 0.04460969939827919,
+      "story": 6.343578815460205
+    },
+    {
+      "group": "test_stories",
+      "text": 20,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 5.570436954498291,
+      "lora_turn": 0.012355275452136993
+    },
+    {
+      "group": "test_stories",
+      "text": 20,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.41130349040031433,
+      "lora": 0.0012998285237699747,
+      "lora_learned": 0.002381695434451103,
+      "story": 0.4905412197113037
+    },
+    {
+      "group": "test_stories",
+      "text": 20,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.32966846227645874,
+      "lora_turn": 0.0016699546249583364
+    },
+    {
+      "group": "test_stories",
+      "text": 20,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.6024225950241089,
+      "lora": 0.002848273143172264,
+      "lora_learned": 0.011687669903039932,
+      "story": 1.683518409729004
+    },
+    {
+      "group": "test_stories",
+      "text": 20,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.3608900308609009,
+      "lora_turn": 0.003860069904476404
+    },
+    {
+      "group": "test_stories",
+      "text": 20,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 4.847291469573975,
+      "lora": 0.010282391682267189,
+      "lora_learned": 0.03500133752822876,
+      "story": 4.465595722198486
+    },
+    {
+      "group": "test_stories",
+      "text": 20,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 4.222680568695068,
+      "lora_turn": 0.010487383231520653
+    },
+    {
+      "group": "test_stories",
+      "text": 21,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.39933159947395325,
+      "lora": 0.0011432846076786518,
+      "lora_learned": 0.002190465573221445,
+      "story": 0.5141900181770325
+    },
+    {
+      "group": "test_stories",
+      "text": 21,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.34268295764923096,
+      "lora_turn": 0.0013945373939350247
+    },
+    {
+      "group": "test_stories",
+      "text": 21,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.7062097787857056,
+      "lora": 0.0020915037021040916,
+      "lora_learned": 0.0059752692468464375,
+      "story": 2.032075881958008
+    },
+    {
+      "group": "test_stories",
+      "text": 21,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.498345971107483,
+      "lora_turn": 0.003366547403857112
+    },
+    {
+      "group": "test_stories",
+      "text": 21,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 5.481516361236572,
+      "lora": 0.009327803738415241,
+      "lora_learned": 0.030172908678650856,
+      "story": 6.0193681716918945
+    },
+    {
+      "group": "test_stories",
+      "text": 21,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 4.896444797515869,
+      "lora_turn": 0.020610081031918526
+    },
+    {
+      "group": "test_stories",
+      "text": 21,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.41180965304374695,
+      "lora": 0.0012610836420208216,
+      "lora_learned": 0.0022790348157286644,
+      "story": 0.4918362498283386
+    },
+    {
+      "group": "test_stories",
+      "text": 21,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.32549241185188293,
+      "lora_turn": 0.0015390171902254224
+    },
+    {
+      "group": "test_stories",
+      "text": 21,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.570603370666504,
+      "lora": 0.0025466401129961014,
+      "lora_learned": 0.007029078435152769,
+      "story": 1.712463617324829
+    },
+    {
+      "group": "test_stories",
+      "text": 21,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.3344992399215698,
+      "lora_turn": 0.003939385060220957
+    },
+    {
+      "group": "test_stories",
+      "text": 21,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 4.858939170837402,
+      "lora": 0.00937639456242323,
+      "lora_learned": 0.023168709129095078,
+      "story": 4.695034980773926
+    },
+    {
+      "group": "test_stories",
+      "text": 21,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 4.24215030670166,
+      "lora_turn": 0.010785485617816448
+    },
+    {
+      "group": "test_stories",
+      "text": 22,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.5288587212562561,
+      "lora": 0.0012846237514168024,
+      "lora_learned": 0.0022463384084403515,
+      "story": 0.6094768643379211
+    },
+    {
+      "group": "test_stories",
+      "text": 22,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.46667537093162537,
+      "lora_turn": 0.0013342880411073565
+    },
+    {
+      "group": "test_stories",
+      "text": 22,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 2.3025882244110107,
+      "lora": 0.0020257984288036823,
+      "lora_learned": 0.006967493798583746,
+      "story": 2.513885259628296
+    },
+    {
+      "group": "test_stories",
+      "text": 22,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 2.085709571838379,
+      "lora_turn": 0.0040070791728794575
+    },
+    {
+      "group": "test_stories",
+      "text": 22,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 6.127180576324463,
+      "lora": 0.00880067702382803,
+      "lora_learned": 0.02091258578002453,
+      "story": 6.585794925689697
+    },
+    {
+      "group": "test_stories",
+      "text": 22,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 5.581833839416504,
+      "lora_turn": 0.01315550971776247
+    },
+    {
+      "group": "test_stories",
+      "text": 22,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.47814106941223145,
+      "lora": 0.00124140246771276,
+      "lora_learned": 0.002301627304404974,
+      "story": 0.5516939163208008
+    },
+    {
+      "group": "test_stories",
+      "text": 22,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.403355211019516,
+      "lora_turn": 0.0013782033929601312
+    },
+    {
+      "group": "test_stories",
+      "text": 22,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.7000155448913574,
+      "lora": 0.0021928108762949705,
+      "lora_learned": 0.006189404521137476,
+      "story": 1.864294409751892
+    },
+    {
+      "group": "test_stories",
+      "text": 22,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.4830206632614136,
+      "lora_turn": 0.0031951693817973137
+    },
+    {
+      "group": "test_stories",
+      "text": 22,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 5.050772190093994,
+      "lora": 0.009919650852680206,
+      "lora_learned": 0.028033627197146416,
+      "story": 4.737732410430908
+    },
+    {
+      "group": "test_stories",
+      "text": 22,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 4.509213447570801,
+      "lora_turn": 0.010171032510697842
+    },
+    {
+      "group": "test_stories",
+      "text": 23,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.42759838700294495,
+      "lora": 0.0011107769096270204,
+      "lora_learned": 0.001643430907279253,
+      "story": 0.5244567394256592
+    },
+    {
+      "group": "test_stories",
+      "text": 23,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.369612455368042,
+      "lora_turn": 0.001482266467064619
+    },
+    {
+      "group": "test_stories",
+      "text": 23,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.6468478441238403,
+      "lora": 0.0018265409162268043,
+      "lora_learned": 0.004359482787549496,
+      "story": 1.8984237909317017
+    },
+    {
+      "group": "test_stories",
+      "text": 23,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.4290845394134521,
+      "lora_turn": 0.003052650485187769
+    },
+    {
+      "group": "test_stories",
+      "text": 23,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 5.283063888549805,
+      "lora": 0.00830554123967886,
+      "lora_learned": 0.027469592168927193,
+      "story": 6.0898261070251465
+    },
+    {
+      "group": "test_stories",
+      "text": 23,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 4.6529669761657715,
+      "lora_turn": 0.013602565973997116
+    },
+    {
+      "group": "test_stories",
+      "text": 23,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.4247513711452484,
+      "lora": 0.0011915372451767325,
+      "lora_learned": 0.0019289316842332482,
+      "story": 0.5085656046867371
+    },
+    {
+      "group": "test_stories",
+      "text": 23,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.3370322287082672,
+      "lora_turn": 0.0015336466021835804
+    },
+    {
+      "group": "test_stories",
+      "text": 23,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.5824553966522217,
+      "lora": 0.0023434681352227926,
+      "lora_learned": 0.005668708588927984,
+      "story": 1.7256516218185425
+    },
+    {
+      "group": "test_stories",
+      "text": 23,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.3540116548538208,
+      "lora_turn": 0.0034925409127026796
+    },
+    {
+      "group": "test_stories",
+      "text": 23,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 4.939465522766113,
+      "lora": 0.009691659361124039,
+      "lora_learned": 0.025824302807450294,
+      "story": 4.751908302307129
+    },
+    {
+      "group": "test_stories",
+      "text": 23,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 4.351373672485352,
+      "lora_turn": 0.011642315424978733
+    },
+    {
+      "group": "test_stories",
+      "text": 24,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.4690763056278229,
+      "lora": 0.0011572145158424973,
+      "lora_learned": 0.001958191394805908,
+      "story": 0.5305710434913635
+    },
+    {
+      "group": "test_stories",
+      "text": 24,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.4097992777824402,
+      "lora_turn": 0.0014731696574017406
+    },
+    {
+      "group": "test_stories",
+      "text": 24,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 2.01322603225708,
+      "lora": 0.0018614056752994657,
+      "lora_learned": 0.006219187285751104,
+      "story": 2.1401290893554688
+    },
+    {
+      "group": "test_stories",
+      "text": 24,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.7776916027069092,
+      "lora_turn": 0.0026294952258467674
+    },
+    {
+      "group": "test_stories",
+      "text": 24,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 6.910041332244873,
+      "lora": 0.009852670133113861,
+      "lora_learned": 0.042989715933799744,
+      "story": 6.818305492401123
+    },
+    {
+      "group": "test_stories",
+      "text": 24,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 6.336363315582275,
+      "lora_turn": 0.013679295778274536
+    },
+    {
+      "group": "test_stories",
+      "text": 24,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.4353208839893341,
+      "lora": 0.0012072458630427718,
+      "lora_learned": 0.0019372705137357116,
+      "story": 0.5312564373016357
+    },
+    {
+      "group": "test_stories",
+      "text": 24,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.35656821727752686,
+      "lora_turn": 0.0013626195723190904
+    },
+    {
+      "group": "test_stories",
+      "text": 24,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.715307354927063,
+      "lora": 0.002464866731315851,
+      "lora_learned": 0.008077820762991905,
+      "story": 1.7932456731796265
+    },
+    {
+      "group": "test_stories",
+      "text": 24,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.4675499200820923,
+      "lora_turn": 0.002999112941324711
+    },
+    {
+      "group": "test_stories",
+      "text": 24,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 5.096177577972412,
+      "lora": 0.00987993460148573,
+      "lora_learned": 0.03575589507818222,
+      "story": 4.728376388549805
+    },
+    {
+      "group": "test_stories",
+      "text": 24,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 4.546894073486328,
+      "lora_turn": 0.008976894430816174
+    },
+    {
+      "group": "test_stories",
+      "text": 25,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.40606772899627686,
+      "lora": 0.0010891484562307596,
+      "lora_learned": 0.0023783333599567413,
+      "story": 0.5729638934135437
+    },
+    {
+      "group": "test_stories",
+      "text": 25,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.3477013111114502,
+      "lora_turn": 0.0013441701885312796
+    },
+    {
+      "group": "test_stories",
+      "text": 25,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.4879403114318848,
+      "lora": 0.0018431488424539566,
+      "lora_learned": 0.006551659666001797,
+      "story": 1.869820237159729
+    },
+    {
+      "group": "test_stories",
+      "text": 25,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.2607418298721313,
+      "lora_turn": 0.003160211956128478
+    },
+    {
+      "group": "test_stories",
+      "text": 25,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 5.039425849914551,
+      "lora": 0.009975570254027843,
+      "lora_learned": 0.04273036867380142,
+      "story": 5.938140869140625
+    },
+    {
+      "group": "test_stories",
+      "text": 25,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 4.383436679840088,
+      "lora_turn": 0.014952685683965683
+    },
+    {
+      "group": "test_stories",
+      "text": 25,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.35892757773399353,
+      "lora": 0.001092577469535172,
+      "lora_learned": 0.0021797872614115477,
+      "story": 0.46172234416007996
+    },
+    {
+      "group": "test_stories",
+      "text": 25,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.28614282608032227,
+      "lora_turn": 0.0013158947695046663
+    },
+    {
+      "group": "test_stories",
+      "text": 25,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.3088630437850952,
+      "lora": 0.0022669921163469553,
+      "lora_learned": 0.006477124057710171,
+      "story": 1.5234075784683228
+    },
+    {
+      "group": "test_stories",
+      "text": 25,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.1046857833862305,
+      "lora_turn": 0.0030139638110995293
+    },
+    {
+      "group": "test_stories",
+      "text": 25,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 4.382493495941162,
+      "lora": 0.00763519573956728,
+      "lora_learned": 0.02424832060933113,
+      "story": 4.320498943328857
+    },
+    {
+      "group": "test_stories",
+      "text": 25,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 3.8121659755706787,
+      "lora_turn": 0.008443848229944706
+    },
+    {
+      "group": "test_stories",
+      "text": 26,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.4792933464050293,
+      "lora": 0.0012213422451168299,
+      "lora_learned": 0.0022374363616108894,
+      "story": 0.561902642250061
+    },
+    {
+      "group": "test_stories",
+      "text": 26,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.4256225824356079,
+      "lora_turn": 0.0012673594756051898
+    },
+    {
+      "group": "test_stories",
+      "text": 26,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.8541793823242188,
+      "lora": 0.0024618261959403753,
+      "lora_learned": 0.007732212543487549,
+      "story": 2.075521230697632
+    },
+    {
+      "group": "test_stories",
+      "text": 26,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.6633108854293823,
+      "lora_turn": 0.003048009006306529
+    },
+    {
+      "group": "test_stories",
+      "text": 26,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 5.700135231018066,
+      "lora": 0.010490968823432922,
+      "lora_learned": 0.048149578273296356,
+      "story": 6.39885950088501
+    },
+    {
+      "group": "test_stories",
+      "text": 26,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 5.261562824249268,
+      "lora_turn": 0.011982725001871586
+    },
+    {
+      "group": "test_stories",
+      "text": 26,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.44727781414985657,
+      "lora": 0.0012047692434862256,
+      "lora_learned": 0.0021258725319057703,
+      "story": 0.537614107131958
+    },
+    {
+      "group": "test_stories",
+      "text": 26,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.3744856119155884,
+      "lora_turn": 0.0014753473224118352
+    },
+    {
+      "group": "test_stories",
+      "text": 26,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.5488537549972534,
+      "lora": 0.002542292233556509,
+      "lora_learned": 0.007452725432813168,
+      "story": 1.6208018064498901
+    },
+    {
+      "group": "test_stories",
+      "text": 26,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.3460954427719116,
+      "lora_turn": 0.0033233847934752703
+    },
+    {
+      "group": "test_stories",
+      "text": 26,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 5.06308650970459,
+      "lora": 0.010145235806703568,
+      "lora_learned": 0.033590950071811676,
+      "story": 4.650302886962891
+    },
+    {
+      "group": "test_stories",
+      "text": 26,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 4.534454822540283,
+      "lora_turn": 0.011244638822972775
+    },
+    {
+      "group": "test_stories",
+      "text": 27,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.4679241180419922,
+      "lora": 0.0013585839187726378,
+      "lora_learned": 0.0018857767572626472,
+      "story": 0.5734705328941345
+    },
+    {
+      "group": "test_stories",
+      "text": 27,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.41056498885154724,
+      "lora_turn": 0.0015119711169973016
+    },
+    {
+      "group": "test_stories",
+      "text": 27,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.7476075887680054,
+      "lora": 0.0027639104519039392,
+      "lora_learned": 0.007546585984528065,
+      "story": 2.047712564468384
+    },
+    {
+      "group": "test_stories",
+      "text": 27,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.5571633577346802,
+      "lora_turn": 0.005060690920799971
+    },
+    {
+      "group": "test_stories",
+      "text": 27,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 5.968163967132568,
+      "lora": 0.011864402331411839,
+      "lora_learned": 0.04589945822954178,
+      "story": 6.179452419281006
+    },
+    {
+      "group": "test_stories",
+      "text": 27,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 5.406986713409424,
+      "lora_turn": 0.02537296526134014
+    },
+    {
+      "group": "test_stories",
+      "text": 27,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.5152583122253418,
+      "lora": 0.0012148533714935184,
+      "lora_learned": 0.001939660287462175,
+      "story": 0.5262273550033569
+    },
+    {
+      "group": "test_stories",
+      "text": 27,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.42687109112739563,
+      "lora_turn": 0.0014585175085812807
+    },
+    {
+      "group": "test_stories",
+      "text": 27,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.7119035720825195,
+      "lora": 0.002648349152877927,
+      "lora_learned": 0.007022310048341751,
+      "story": 1.6675705909729004
+    },
+    {
+      "group": "test_stories",
+      "text": 27,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 1.4738322496414185,
+      "lora_turn": 0.004164661280810833
+    },
+    {
+      "group": "test_stories",
+      "text": 27,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 4.531075477600098,
+      "lora": 0.011792732402682304,
+      "lora_learned": 0.03441392257809639,
+      "story": 4.254654884338379
+    },
+    {
+      "group": "test_stories",
+      "text": 27,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 3.9230763912200928,
+      "lora_turn": 0.016475357115268707
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 0,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.16979114711284637,
+      "lora": 0.0012811357155442238,
+      "lora_learned": 0.0014335442101582885,
+      "story": 0.2539767622947693
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 0,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.07572925835847855,
+      "lora_turn": 0.0011786236427724361
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 0,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 0.9884416460990906,
+      "lora": 0.002386274514719844,
+      "lora_learned": 0.005190957337617874,
+      "story": 1.1551246643066406
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 0,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.46889668703079224,
+      "lora_turn": 0.002623750828206539
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 0,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 4.544767379760742,
+      "lora": 0.009999413043260574,
+      "lora_learned": 0.02275679260492325,
+      "story": 4.698749542236328
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 0,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 1.7954432964324951,
+      "lora_turn": 0.004981362726539373
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 0,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.16136112809181213,
+      "lora": 0.0014057339867576957,
+      "lora_learned": 0.0018431341741234064,
+      "story": 0.33093613386154175
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 0,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.03872000426054001,
+      "lora_turn": 0.0016346108168363571
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 0,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 0.8515440225601196,
+      "lora": 0.0020051239989697933,
+      "lora_learned": 0.004590247757732868,
+      "story": 1.1892144680023193
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 0,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.32804766297340393,
+      "lora_turn": 0.003998446278274059
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 0,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 4.102204322814941,
+      "lora": 0.015377720817923546,
+      "lora_learned": 0.04552926868200302,
+      "story": 4.311551094055176
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 0,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 1.7769886255264282,
+      "lora_turn": 0.03896358609199524
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 1,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.18481186032295227,
+      "lora": 0.0013065508101135492,
+      "lora_learned": 0.003403416369110346,
+      "story": 0.32797130942344666
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 1,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.043597135692834854,
+      "lora_turn": 0.0012711408780887723
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 1,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 0.9564224481582642,
+      "lora": 0.003054603235796094,
+      "lora_learned": 0.012300618924200535,
+      "story": 1.2700130939483643
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 1,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.5556546449661255,
+      "lora_turn": 0.005354945082217455
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 1,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 4.184006214141846,
+      "lora": 0.013232158496975899,
+      "lora_learned": 0.06577440351247787,
+      "story": 4.626253128051758
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 1,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 1.7490252256393433,
+      "lora_turn": 0.008829300291836262
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 1,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.15605442225933075,
+      "lora": 0.0009779790416359901,
+      "lora_learned": 0.003205567132681608,
+      "story": 0.3291500508785248
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 1,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.020805101841688156,
+      "lora_turn": 0.0010567645076662302
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 1,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 0.8049334287643433,
+      "lora": 0.0019036144949495792,
+      "lora_learned": 0.009551147930324078,
+      "story": 1.2547794580459595
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 1,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.1663760393857956,
+      "lora_turn": 0.00339660607278347
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 1,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 3.7340919971466064,
+      "lora": 0.012736066244542599,
+      "lora_learned": 0.05649047717452049,
+      "story": 4.14806604385376
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 1,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 1.7136261463165283,
+      "lora_turn": 0.031077302992343903
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 2,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.24398761987686157,
+      "lora": 0.001774214906617999,
+      "lora_learned": 0.0018290781881660223,
+      "story": 0.32390034198760986
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 2,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.09719850867986679,
+      "lora_turn": 0.0022646982688456774
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 2,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 0.9860409498214722,
+      "lora": 0.003567530307918787,
+      "lora_learned": 0.006058710627257824,
+      "story": 1.2681095600128174
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 2,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.4331720173358917,
+      "lora_turn": 0.00541339535266161
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 2,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 4.319056034088135,
+      "lora": 0.012255082838237286,
+      "lora_learned": 0.02387087047100067,
+      "story": 4.988462924957275
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 2,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 1.6453759670257568,
+      "lora_turn": 0.01928666979074478
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 2,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.15359924733638763,
+      "lora": 0.0011534341610968113,
+      "lora_learned": 0.0015190354315564036,
+      "story": 0.2619936168193817
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 2,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.03566918522119522,
+      "lora_turn": 0.0015003527514636517
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 2,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 0.8359103202819824,
+      "lora": 0.002629849361255765,
+      "lora_learned": 0.0072278594598174095,
+      "story": 1.1353789567947388
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 2,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.25133028626441956,
+      "lora_turn": 0.004627319984138012
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 2,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 3.645010232925415,
+      "lora": 0.015584267675876617,
+      "lora_learned": 0.03342977166175842,
+      "story": 4.222781658172607
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 2,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 1.5523457527160645,
+      "lora_turn": 0.026790600270032883
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 3,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.1936454176902771,
+      "lora": 0.0014365832321345806,
+      "lora_learned": 0.002769237384200096,
+      "story": 0.26986026763916016
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 3,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.09329911321401596,
+      "lora_turn": 0.001266077975742519
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 3,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 0.9082084894180298,
+      "lora": 0.004665543790906668,
+      "lora_learned": 0.008789067156612873,
+      "story": 1.0045480728149414
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 3,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.4609413146972656,
+      "lora_turn": 0.003858701093122363
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 3,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 4.1074934005737305,
+      "lora": 0.012794055044651031,
+      "lora_learned": 0.04655541852116585,
+      "story": 4.416429042816162
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 3,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 1.9716485738754272,
+      "lora_turn": 0.011426337994635105
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 3,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.1726222038269043,
+      "lora": 0.0011391200823709369,
+      "lora_learned": 0.0016512610018253326,
+      "story": 0.34351274371147156
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 3,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.06709597259759903,
+      "lora_turn": 0.0013920109486207366
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 3,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 0.6088832020759583,
+      "lora": 0.0018470203503966331,
+      "lora_learned": 0.00980266835540533,
+      "story": 1.0554078817367554
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 3,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.2127269208431244,
+      "lora_turn": 0.0035723596811294556
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 3,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 3.8321876525878906,
+      "lora": 0.01922072097659111,
+      "lora_learned": 0.055461585521698,
+      "story": 4.664883613586426
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 3,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 1.6481565237045288,
+      "lora_turn": 0.01566692255437374
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 4,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.1958824098110199,
+      "lora": 0.001643702038563788,
+      "lora_learned": 0.0030389269813895226,
+      "story": 0.2445155382156372
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 4,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.06316427886486053,
+      "lora_turn": 0.0017258438747376204
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 4,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 0.8574817776679993,
+      "lora": 0.0023129316978156567,
+      "lora_learned": 0.007393918931484222,
+      "story": 0.970654308795929
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 4,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.4393191337585449,
+      "lora_turn": 0.004129593726247549
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 4,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 4.248919486999512,
+      "lora": 0.009985500015318394,
+      "lora_learned": 0.029137859120965004,
+      "story": 4.484465599060059
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 4,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 1.785102128982544,
+      "lora_turn": 0.008283091709017754
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 4,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.09727083146572113,
+      "lora": 0.0009011818910948932,
+      "lora_learned": 0.0018486056942492723,
+      "story": 0.21373462677001953
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 4,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.016637032851576805,
+      "lora_turn": 0.0007034690934233367
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 4,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 0.5670791268348694,
+      "lora": 0.001920724636875093,
+      "lora_learned": 0.00882083922624588,
+      "story": 0.8073669672012329
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 4,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.18459531664848328,
+      "lora_turn": 0.0021128859370946884
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 4,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 4.024125576019287,
+      "lora": 0.017235634848475456,
+      "lora_learned": 0.0645233616232872,
+      "story": 4.211228847503662
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 4,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 1.803442358970642,
+      "lora_turn": 0.009487481787800789
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 5,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.18049345910549164,
+      "lora": 0.0012543112970888615,
+      "lora_learned": 0.002296186750754714,
+      "story": 0.28110262751579285
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 5,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.0625070184469223,
+      "lora_turn": 0.0017055297503247857
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 5,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 0.7695409059524536,
+      "lora": 0.0027609854005277157,
+      "lora_learned": 0.006354685872793198,
+      "story": 1.1609779596328735
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 5,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.29517197608947754,
+      "lora_turn": 0.00811295211315155
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 5,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 3.6957640647888184,
+      "lora": 0.048981864005327225,
+      "lora_learned": 0.07959963381290436,
+      "story": 4.3532514572143555
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 5,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 1.6681997776031494,
+      "lora_turn": 0.05107652395963669
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 5,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.12983961403369904,
+      "lora": 0.000942821498028934,
+      "lora_learned": 0.001848879037424922,
+      "story": 0.23997966945171356
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 5,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.0597027912735939,
+      "lora_turn": 0.0018999812891706824
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 5,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 0.5133346319198608,
+      "lora": 0.004216612316668034,
+      "lora_learned": 0.011739647015929222,
+      "story": 0.7868010401725769
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 5,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.194909930229187,
+      "lora_turn": 0.008962718769907951
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 5,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 3.5820159912109375,
+      "lora": 0.06222980096936226,
+      "lora_learned": 0.12161344289779663,
+      "story": 4.174673557281494
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 5,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 1.708486795425415,
+      "lora_turn": 0.05751144140958786
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 6,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.21072383224964142,
+      "lora": 0.0015056056436151266,
+      "lora_learned": 0.0025104782544076443,
+      "story": 0.2604275941848755
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 6,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.12057892978191376,
+      "lora_turn": 0.0014420051593333483
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 6,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 0.9948811531066895,
+      "lora": 0.0024825050495564938,
+      "lora_learned": 0.008060534484684467,
+      "story": 0.9716818928718567
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 6,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.5377188920974731,
+      "lora_turn": 0.00347714452072978
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 6,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 4.489023685455322,
+      "lora": 0.00954520795494318,
+      "lora_learned": 0.03012300655245781,
+      "story": 4.490028381347656
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 6,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 2.0403971672058105,
+      "lora_turn": 0.010598495602607727
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 6,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.22174222767353058,
+      "lora": 0.0009144653449766338,
+      "lora_learned": 0.0019896526355296373,
+      "story": 0.35134196281433105
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 6,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.09737729281187057,
+      "lora_turn": 0.0008855705382302403
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 6,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 0.812469482421875,
+      "lora": 0.0019039675826206803,
+      "lora_learned": 0.007517331279814243,
+      "story": 1.0611765384674072
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 6,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.5211654305458069,
+      "lora_turn": 0.0037383995950222015
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 6,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 3.62532114982605,
+      "lora": 0.01613403670489788,
+      "lora_learned": 0.047859471291303635,
+      "story": 4.050117492675781
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 6,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 1.729874610900879,
+      "lora_turn": 0.017132919281721115
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 7,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.20020008087158203,
+      "lora": 0.0012994842836633325,
+      "lora_learned": 0.002334460150450468,
+      "story": 0.24608349800109863
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 7,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.11990854144096375,
+      "lora_turn": 0.001654619351029396
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 7,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 0.8660610914230347,
+      "lora": 0.0027433086652308702,
+      "lora_learned": 0.005027133505791426,
+      "story": 0.9899570941925049
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 7,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.4403940737247467,
+      "lora_turn": 0.005184881389141083
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 7,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 4.167737007141113,
+      "lora": 0.0412045493721962,
+      "lora_learned": 0.06879136711359024,
+      "story": 4.244935989379883
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 7,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 1.9236634969711304,
+      "lora_turn": 0.024341441690921783
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 7,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.10534489899873734,
+      "lora": 0.00124060467351228,
+      "lora_learned": 0.0016569799045100808,
+      "story": 0.18497592210769653
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 7,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.03670870512723923,
+      "lora_turn": 0.0013443807838484645
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 7,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 0.6025574803352356,
+      "lora": 0.004456387832760811,
+      "lora_learned": 0.011689264327287674,
+      "story": 0.8558441996574402
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 7,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.17810365557670593,
+      "lora_turn": 0.007464892230927944
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 7,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 4.059329032897949,
+      "lora": 0.04678574576973915,
+      "lora_learned": 0.09266111254692078,
+      "story": 4.425760269165039
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 7,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 1.960275650024414,
+      "lora_turn": 0.034061454236507416
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 8,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.2066335678100586,
+      "lora": 0.0011567915789783,
+      "lora_learned": 0.0023871376179158688,
+      "story": 0.2875750958919525
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 8,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.17310670018196106,
+      "lora_turn": 0.0014633063692599535
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 8,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 0.8990669250488281,
+      "lora": 0.0028604113031178713,
+      "lora_learned": 0.005487462040036917,
+      "story": 1.0540220737457275
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 8,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.47550538182258606,
+      "lora_turn": 0.003941967152059078
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 8,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 4.566457271575928,
+      "lora": 0.012125764973461628,
+      "lora_learned": 0.017801931127905846,
+      "story": 4.585958957672119
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 8,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 2.0997681617736816,
+      "lora_turn": 0.014145693741738796
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 8,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.13339053094387054,
+      "lora": 0.000978053780272603,
+      "lora_learned": 0.0019372483948245645,
+      "story": 0.28136757016181946
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 8,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.04524558410048485,
+      "lora_turn": 0.0016270283376798034
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 8,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 0.7706761360168457,
+      "lora": 0.001678859000094235,
+      "lora_learned": 0.004507869016379118,
+      "story": 0.9944323301315308
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 8,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.4104157090187073,
+      "lora_turn": 0.0030198090244084597
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 8,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 3.4320461750030518,
+      "lora": 0.016361257061362267,
+      "lora_learned": 0.03100140392780304,
+      "story": 3.854397773742676
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 8,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 1.4521602392196655,
+      "lora_turn": 0.026818741112947464
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 9,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.16559216380119324,
+      "lora": 0.001410720287822187,
+      "lora_learned": 0.0030898351687937975,
+      "story": 0.25501295924186707
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 9,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.045538462698459625,
+      "lora_turn": 0.001888834871351719
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 9,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 0.652093231678009,
+      "lora": 0.0028572867158800364,
+      "lora_learned": 0.007942607626318932,
+      "story": 0.92313551902771
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 9,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.26954928040504456,
+      "lora_turn": 0.007524021435528994
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 9,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 3.6320083141326904,
+      "lora": 0.03077136166393757,
+      "lora_learned": 0.07564257830381393,
+      "story": 4.293229579925537
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 9,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 1.355871558189392,
+      "lora_turn": 0.029457272961735725
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 9,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.14087297022342682,
+      "lora": 0.0009495493723079562,
+      "lora_learned": 0.0023095798678696156,
+      "story": 0.2692735195159912
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 9,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.037832364439964294,
+      "lora_turn": 0.002252197125926614
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 9,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 0.5841368436813354,
+      "lora": 0.0034923700150102377,
+      "lora_learned": 0.014446105808019638,
+      "story": 0.92911696434021
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 9,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.1477283239364624,
+      "lora_turn": 0.0071655442006886005
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 9,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 3.508082628250122,
+      "lora": 0.027197133749723434,
+      "lora_learned": 0.06765502691268921,
+      "story": 3.980865478515625
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 9,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 1.3540613651275635,
+      "lora_turn": 0.04627765715122223
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 10,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.22390441596508026,
+      "lora": 0.0015289448201656342,
+      "lora_learned": 0.0027593281120061874,
+      "story": 0.3215431272983551
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 10,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.11798632889986038,
+      "lora_turn": 0.0031651556491851807
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 10,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.0457297563552856,
+      "lora": 0.005959154572337866,
+      "lora_learned": 0.011278602294623852,
+      "story": 1.244805932044983
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 10,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.5057583451271057,
+      "lora_turn": 0.011585378088057041
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 10,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 4.280694484710693,
+      "lora": 0.024595221504569054,
+      "lora_learned": 0.043877940624952316,
+      "story": 4.644382476806641
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 10,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 2.2617549896240234,
+      "lora_turn": 0.05160792917013168
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 10,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.14560852944850922,
+      "lora": 0.0013960207579657435,
+      "lora_learned": 0.002007104689255357,
+      "story": 0.33102190494537354
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 10,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.04551328346133232,
+      "lora_turn": 0.002416012343019247
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 10,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 0.5980694890022278,
+      "lora": 0.0038188293110579252,
+      "lora_learned": 0.00771941477432847,
+      "story": 1.1048485040664673
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 10,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.18484826385974884,
+      "lora_turn": 0.008450636640191078
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 10,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 3.532907485961914,
+      "lora": 0.024867026135325432,
+      "lora_learned": 0.061457421630620956,
+      "story": 4.435964107513428
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 10,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 1.6890816688537598,
+      "lora_turn": 0.0542634017765522
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 11,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.20496509969234467,
+      "lora": 0.0017388638807460666,
+      "lora_learned": 0.00292015727609396,
+      "story": 0.2361195683479309
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 11,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.10427360236644745,
+      "lora_turn": 0.0019225823925808072
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 11,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.0506625175476074,
+      "lora": 0.0028892741538584232,
+      "lora_learned": 0.006405900698155165,
+      "story": 0.9970802664756775
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 11,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.5990634560585022,
+      "lora_turn": 0.009370274841785431
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 11,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 4.227992534637451,
+      "lora": 0.010635613463819027,
+      "lora_learned": 0.02860322780907154,
+      "story": 4.387833118438721
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 11,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 1.8560371398925781,
+      "lora_turn": 0.006135362666100264
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 11,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.13511744141578674,
+      "lora": 0.0011540460400283337,
+      "lora_learned": 0.0030853005591779947,
+      "story": 0.23090295493602753
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 11,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.027629317715764046,
+      "lora_turn": 0.0007802141481079161
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 11,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.0555905103683472,
+      "lora": 0.0021805220749229193,
+      "lora_learned": 0.012841224670410156,
+      "story": 1.1889580488204956
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 11,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.4007378816604614,
+      "lora_turn": 0.0043047945946455
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 11,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 3.651522636413574,
+      "lora": 0.01679406687617302,
+      "lora_learned": 0.04339119791984558,
+      "story": 3.8902220726013184
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 11,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 1.6070189476013184,
+      "lora_turn": 0.017139988020062447
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 12,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.20390790700912476,
+      "lora": 0.0019912784919142723,
+      "lora_learned": 0.002777171554043889,
+      "story": 0.251980185508728
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 12,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.10422204434871674,
+      "lora_turn": 0.002267375122755766
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 12,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 0.8105936646461487,
+      "lora": 0.0030001429840922356,
+      "lora_learned": 0.009268943220376968,
+      "story": 1.0085262060165405
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 12,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.3948724865913391,
+      "lora_turn": 0.01155125256627798
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 12,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 4.149523735046387,
+      "lora": 0.045602552592754364,
+      "lora_learned": 0.10131075978279114,
+      "story": 4.449560165405273
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 12,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 1.9042083024978638,
+      "lora_turn": 0.05229669064283371
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 12,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.11601871997117996,
+      "lora": 0.0009153058053925633,
+      "lora_learned": 0.0016451028641313314,
+      "story": 0.20185603201389313
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 12,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.04693000018596649,
+      "lora_turn": 0.0018111231038346887
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 12,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 0.45152297616004944,
+      "lora": 0.003399257780984044,
+      "lora_learned": 0.01018181350082159,
+      "story": 0.6875359416007996
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 12,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.15780335664749146,
+      "lora_turn": 0.009187506511807442
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 12,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 3.88266658782959,
+      "lora": 0.040226519107818604,
+      "lora_learned": 0.09879061579704285,
+      "story": 4.406286716461182
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 12,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 1.8242206573486328,
+      "lora_turn": 0.040301013737916946
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 13,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.2836401164531708,
+      "lora": 0.0014266520738601685,
+      "lora_learned": 0.005975631065666676,
+      "story": 0.29403814673423767
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 13,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.1660086065530777,
+      "lora_turn": 0.0025418868754059076
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 13,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.0465480089187622,
+      "lora": 0.0030924419406801462,
+      "lora_learned": 0.008903177455067635,
+      "story": 1.0786479711532593
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 13,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.5643436908721924,
+      "lora_turn": 0.005462457425892353
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 13,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 4.368520259857178,
+      "lora": 0.010139154270291328,
+      "lora_learned": 0.03552224114537239,
+      "story": 4.716701030731201
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 13,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 1.8498268127441406,
+      "lora_turn": 0.02043362893164158
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 13,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.28156572580337524,
+      "lora": 0.0010160477831959724,
+      "lora_learned": 0.004436109215021133,
+      "story": 0.4350413382053375
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 13,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.08281339704990387,
+      "lora_turn": 0.0016544690588489175
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 13,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 0.8851316571235657,
+      "lora": 0.0019737647380679846,
+      "lora_learned": 0.008673879317939281,
+      "story": 1.323251485824585
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 13,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.4787740111351013,
+      "lora_turn": 0.006940972059965134
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 13,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 3.853957414627075,
+      "lora": 0.01664857752621174,
+      "lora_learned": 0.0715704932808876,
+      "story": 4.339587211608887
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 13,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 1.8475080728530884,
+      "lora_turn": 0.031522851437330246
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 14,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.18448148667812347,
+      "lora": 0.001424700953066349,
+      "lora_learned": 0.0030425339937210083,
+      "story": 0.21866777539253235
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 14,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.08548352867364883,
+      "lora_turn": 0.0015518126310780644
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 14,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.0655362606048584,
+      "lora": 0.00398935005068779,
+      "lora_learned": 0.02700423076748848,
+      "story": 1.0535452365875244
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 14,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.5307048559188843,
+      "lora_turn": 0.017528479918837547
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 14,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 4.653995513916016,
+      "lora": 0.012705318629741669,
+      "lora_learned": 0.05100386589765549,
+      "story": 4.484141826629639
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 14,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 2.246335029602051,
+      "lora_turn": 0.01910051330924034
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 14,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.1467677801847458,
+      "lora": 0.001169030205346644,
+      "lora_learned": 0.005584790371358395,
+      "story": 0.2180933654308319
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 14,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.03905811905860901,
+      "lora_turn": 0.002275308361276984
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 14,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 0.9993140697479248,
+      "lora": 0.0041853152215480804,
+      "lora_learned": 0.03990583121776581,
+      "story": 1.1223585605621338
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 14,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.46766045689582825,
+      "lora_turn": 0.013723650015890598
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 14,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 3.9080893993377686,
+      "lora": 0.024773016571998596,
+      "lora_learned": 0.09335385262966156,
+      "story": 4.2364397048950195
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 14,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 1.8589890003204346,
+      "lora_turn": 0.08163949102163315
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 15,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.18767516314983368,
+      "lora": 0.0014922263799235225,
+      "lora_learned": 0.0031661458779126406,
+      "story": 0.2538958489894867
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 15,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.04421597346663475,
+      "lora_turn": 0.0021098318975418806
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 15,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 0.8952763676643372,
+      "lora": 0.0025068081449717283,
+      "lora_learned": 0.010330773890018463,
+      "story": 1.0863980054855347
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 15,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.45984840393066406,
+      "lora_turn": 0.0102320471778512
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 15,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 4.507750511169434,
+      "lora": 0.011001843959093094,
+      "lora_learned": 0.05183104798197746,
+      "story": 4.6243462562561035
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 15,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 1.9028584957122803,
+      "lora_turn": 0.023650897666811943
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 15,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.11336872726678848,
+      "lora": 0.0009168357355520129,
+      "lora_learned": 0.0021394644863903522,
+      "story": 0.1967528909444809
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 15,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.02430734783411026,
+      "lora_turn": 0.001549055683426559
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 15,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 0.7368210554122925,
+      "lora": 0.002264950191602111,
+      "lora_learned": 0.012050563469529152,
+      "story": 0.9080699682235718
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 15,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.2596759498119354,
+      "lora_turn": 0.006565032061189413
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 15,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 4.120517730712891,
+      "lora": 0.01731502078473568,
+      "lora_learned": 0.06759041547775269,
+      "story": 4.194911003112793
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 15,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 1.9222159385681152,
+      "lora_turn": 0.020781246945261955
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 16,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.2180754542350769,
+      "lora": 0.002415039110928774,
+      "lora_learned": 0.002173491520807147,
+      "story": 0.28923407196998596
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 16,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.09044069051742554,
+      "lora_turn": 0.00517679937183857
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 16,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 0.9491550326347351,
+      "lora": 0.004489037208259106,
+      "lora_learned": 0.015187464654445648,
+      "story": 1.128013014793396
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 16,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.5003868937492371,
+      "lora_turn": 0.03612132370471954
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 16,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 4.4014458656311035,
+      "lora": 0.017755648121237755,
+      "lora_learned": 0.03515375778079033,
+      "story": 4.4971442222595215
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 16,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 2.3073272705078125,
+      "lora_turn": 0.06993739306926727
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 16,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.12240481376647949,
+      "lora": 0.0007810507668182254,
+      "lora_learned": 0.0015718350186944008,
+      "story": 0.21943800151348114
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 16,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.0281524620950222,
+      "lora_turn": 0.003953386098146439
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 16,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 0.5414369702339172,
+      "lora": 0.0030220404732972383,
+      "lora_learned": 0.010138573125004768,
+      "story": 0.8509100079536438
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 16,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.16455811262130737,
+      "lora_turn": 0.01417831052094698
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 16,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 3.674203872680664,
+      "lora": 0.02018565498292446,
+      "lora_learned": 0.05746500566601753,
+      "story": 4.465810298919678
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 16,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 1.5601582527160645,
+      "lora_turn": 0.057841427624225616
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 17,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.18128564953804016,
+      "lora": 0.001192413386888802,
+      "lora_learned": 0.0025966656394302845,
+      "story": 0.22667638957500458
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 17,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.10424939543008804,
+      "lora_turn": 0.0012407437898218632
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 17,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 0.9752367734909058,
+      "lora": 0.003638800699263811,
+      "lora_learned": 0.013507316820323467,
+      "story": 1.0236876010894775
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 17,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.5145303010940552,
+      "lora_turn": 0.0036630011163651943
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 17,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 4.6547722816467285,
+      "lora": 0.00878752302378416,
+      "lora_learned": 0.030961990356445312,
+      "story": 4.458355903625488
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 17,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 2.3813650608062744,
+      "lora_turn": 0.010881928727030754
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 17,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.11399887502193451,
+      "lora": 0.0007680131820961833,
+      "lora_learned": 0.0022193605545908213,
+      "story": 0.18962901830673218
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 17,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.025008684024214745,
+      "lora_turn": 0.0009359981049783528
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 17,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 1.0847777128219604,
+      "lora": 0.0018024772871285677,
+      "lora_learned": 0.026988517493009567,
+      "story": 1.193588376045227
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 17,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.4298474192619324,
+      "lora_turn": 0.006808175239712
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 17,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 3.8781394958496094,
+      "lora": 0.016156412661075592,
+      "lora_learned": 0.05914532393217087,
+      "story": 4.103992462158203
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 17,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 1.9352891445159912,
+      "lora_turn": 0.03026559390127659
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 18,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.18691867589950562,
+      "lora": 0.003039917442947626,
+      "lora_learned": 0.0035168591421097517,
+      "story": 0.30666109919548035
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 18,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.10579068213701248,
+      "lora_turn": 0.00104834686499089
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 18,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 0.9087501168251038,
+      "lora": 0.005062566138803959,
+      "lora_learned": 0.014018015936017036,
+      "story": 1.217282772064209
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 18,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.49428775906562805,
+      "lora_turn": 0.0030407721642404795
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 18,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 4.3057708740234375,
+      "lora": 0.015046154148876667,
+      "lora_learned": 0.03138957917690277,
+      "story": 4.317591667175293
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 18,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 2.4116761684417725,
+      "lora_turn": 0.0045134094543755054
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 18,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.0929117426276207,
+      "lora": 0.0010168604785576463,
+      "lora_learned": 0.001773059950210154,
+      "story": 0.19516520202159882
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 18,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.03166225552558899,
+      "lora_turn": 0.0007673774962313473
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 18,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 0.5789104700088501,
+      "lora": 0.004401735030114651,
+      "lora_learned": 0.008521411567926407,
+      "story": 0.8409322500228882
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 18,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.2272968888282776,
+      "lora_turn": 0.0023649344220757484
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 18,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 3.7449734210968018,
+      "lora": 0.02391112595796585,
+      "lora_learned": 0.05236201360821724,
+      "story": 4.278897762298584
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 18,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 1.8153241872787476,
+      "lora_turn": 0.011624977923929691
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 19,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.2740117013454437,
+      "lora": 0.001974287210032344,
+      "lora_learned": 0.003324743825942278,
+      "story": 0.3162577152252197
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 19,
+      "emotion": "desperate",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.14422103762626648,
+      "lora_turn": 0.0019561343360692263
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 19,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 0.9877668023109436,
+      "lora": 0.0026733563281595707,
+      "lora_learned": 0.006416865158826113,
+      "story": 1.0884376764297485
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 19,
+      "emotion": "desperate",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.5564746856689453,
+      "lora_turn": 0.0033503316808491945
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 19,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 4.415484428405762,
+      "lora": 0.010849736630916595,
+      "lora_learned": 0.024948986247181892,
+      "story": 4.667993545532227
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 19,
+      "emotion": "desperate",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 1.8525068759918213,
+      "lora_turn": 0.008752919733524323
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 19,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector",
+      "unsteered": 0.14942629635334015,
+      "lora": 0.001032726257108152,
+      "lora_learned": 0.0020401354413479567,
+      "story": 0.2957214117050171
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 19,
+      "emotion": "calm",
+      "strength": 0.25,
+      "reference": "vector_turn",
+      "unsteered": 0.04535215348005295,
+      "lora_turn": 0.0010223325807601213
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 19,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector",
+      "unsteered": 0.7270166277885437,
+      "lora": 0.002197159919887781,
+      "lora_learned": 0.00511404313147068,
+      "story": 1.1337471008300781
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 19,
+      "emotion": "calm",
+      "strength": 0.5,
+      "reference": "vector_turn",
+      "unsteered": 0.33231502771377563,
+      "lora_turn": 0.0028948946855962276
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 19,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector",
+      "unsteered": 3.6776559352874756,
+      "lora": 0.014546781778335571,
+      "lora_learned": 0.04929473251104355,
+      "story": 4.2008490562438965
+    },
+    {
+      "group": "everyday_prompts",
+      "text": 19,
+      "emotion": "calm",
+      "strength": 1.0,
+      "reference": "vector_turn",
+      "unsteered": 1.6393002271652222,
+      "lora_turn": 0.01508322823792696
+    }
+  ]
+}

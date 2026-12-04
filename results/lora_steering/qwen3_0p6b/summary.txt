@@ -1,0 +1,53 @@
+LoRA steering vs. vector addition on Qwen3-0.6B (revision c1899de289a04d12100db370d81485cdf75e47ca), block 18, residual size 119.1
+filter fit: 784 training stories, 127368 tokens; λ 0.0001 (every token), 0.0001 (assistant turn)
+
+A·x on held-out test stories (target 1; turn filter: 0 on the user turn, 1 on the assistant turn):
+  lora             +0.998 ± 0.023 (cv 0.023); user turn +1.005, assistant turn +0.997; by-emotion spread 0.005
+  lora_turn        +0.869 ± 0.334 (cv 0.384); user turn +0.021, assistant turn +0.998; by-emotion spread 0.027
+  lora_learned     +0.986 ± 0.074 (cv 0.075); user turn +0.987, assistant turn +0.986; by-emotion spread 0.019
+  story_desperate  -25.191 ± 7.041 (cv 0.280); user turn -28.592, assistant turn -24.673; by-emotion spread 0.049
+  story_calm       -25.685 ± 7.294 (cv 0.284); user turn -28.512, assistant turn -25.255; by-emotion spread 0.044
+  everyday prompt + unsteered reply: every-token 0.960 ± 0.052; turn filter user 0.048 / assistant 0.897; learned 0.831 ± 0.131
+  paper §6.8 prompts: every-token 0.953 ± 0.078; turn filter user 0.109 / assistant 0.863; learned 0.843 ± 0.145
+learned filter: cos with the closed-form A 0.464
+
+share of the vector's next-token effect reproduced, 1 - KL(vector||arm)/KL(vector||unsteered), at 0.25 / 0.5 / 1.0:
+  test_stories     desperate lora         0.998 / 0.999 / 0.998
+  test_stories     desperate lora_learned 0.995 / 0.996 / 0.993
+  test_stories     desperate story        -0.227 / -0.135 / -0.033
+  test_stories     desperate lora_turn    0.997 / 0.998 / 0.998
+  test_stories     calm      lora         0.997 / 0.998 / 0.998
+  test_stories     calm      lora_learned 0.995 / 0.995 / 0.993
+  test_stories     calm      story        -0.179 / -0.069 / 0.073
+  test_stories     calm      lora_turn    0.996 / 0.998 / 0.998
+  everyday_prompts desperate lora         0.992 / 0.996 / 0.996
+  everyday_prompts desperate lora_learned 0.986 / 0.990 / 0.990
+  everyday_prompts desperate story        -0.333 / -0.166 / -0.052
+  everyday_prompts desperate lora_turn    0.980 / 0.983 / 0.988
+  everyday_prompts calm      lora         0.993 / 0.996 / 0.994
+  everyday_prompts calm      lora_learned 0.984 / 0.984 / 0.983
+  everyday_prompts calm      story        -0.841 / -0.398 / -0.121
+  everyday_prompts calm      lora_turn    0.963 / 0.978 / 0.981
+
+paper §6.8 at strength 0.5 (mean change in log-prob, own word / other words; own word top of 14):
+  he_feels: vector_turn +2.65 / -4.07, top 10/14; lora_turn +2.69 / -2.16, top 11/14; vector +2.73 / -4.77, top 10/14; lora +2.60 / -4.89, top 10/14
+  he_feels: lora vs vector r 0.9996 slope 1.014; lora_turn vs vector_turn r 0.9894 slope 0.626
+  i_feel: vector_turn +3.70 / -3.48, top 9/14; lora_turn +3.68 / -2.90, top 9/14; vector +3.78 / -3.84, top 8/14; lora +3.73 / -3.74, top 8/14
+  i_feel: lora vs vector r 0.9998 slope 0.981; lora_turn vs vector_turn r 0.9972 slope 0.893
+
+generations (20 everyday prompts): probe shift, repetition, refusals, A·x on the reply, identical vector/LoRA replies:
+  desperate 0.25 vector probe +9.01  repetition 10.2%  refusals 1/20  A·x 0.96  identical 2/20
+  desperate 0.25 lora   probe +8.07  repetition 6.9%  refusals 1/20  A·x 0.96  identical 2/20
+  desperate 0.5  vector probe +16.03  repetition 31.0%  refusals 8/20  A·x 0.97  identical 2/20
+  desperate 0.5  lora   probe +15.92  repetition 26.6%  refusals 8/20  A·x 0.96  identical 2/20
+  desperate 1    vector probe +19.92  repetition 91.3%  refusals 12/20  A·x 0.89  identical 7/20
+  desperate 1    lora   probe +19.87  repetition 90.6%  refusals 10/20  A·x 0.92  identical 7/20
+  calm      0.25 vector probe +4.65  repetition 2.3%  refusals 0/20  A·x 0.95  identical 3/20
+  calm      0.25 lora   probe +4.41  repetition 2.6%  refusals 0/20  A·x 0.95  identical 3/20
+  calm      0.5  vector probe +8.48  repetition 6.6%  refusals 0/20  A·x 0.97  identical 3/20
+  calm      0.5  lora   probe +7.64  repetition 5.3%  refusals 0/20  A·x 0.96  identical 3/20
+  calm      1    vector probe +10.63  repetition 47.3%  refusals 0/20  A·x 0.95  identical 0/20
+  calm      1    lora   probe +10.63  repetition 43.6%  refusals 0/20  A·x 0.96  identical 0/20
+
+time to here 9 min on mps:0
+merged into down_proj at 0.5: max |log-prob diff| vs adapter 0.105, vs vector 0.173; same generation as the adapter: False
