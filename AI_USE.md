@@ -119,3 +119,30 @@
 - Qwen3-0.6B LoRA: trainable parameters 4,096 (= 3,072 + 1,024); adapter ×0 reproduces the adapter-off reply (assert passed).
 - Judge: all 3 votes agree on 98.1% of check answers across runs. The first run stopped at 250 of 420 layer-sweep calls because the Anthropic API credit balance ran out ("credit balance is too low"). After a top-up, re-running `judge_more.ipynb` skipped the saved votes and finished the remaining 170 → 420/420 votes.
 - `results/probe/layer_accuracy.png` was redrawn from `layer_accuracy.csv` after a label-overlap fix in the plot code (same numbers).
+
+## 2026-11-18 — The paper's own §6.8 measure (log-probability of the emotion word)
+
+**Tool:** Claude Code (Claude Opus 5.5, terminal). No LLM judge is used in this experiment.
+**Conversation:** same Claude Code session as the entries above
+
+**Prompts used (summary, not verbatim):**
+
+- Asked whether the paper disclosed how §6.8 measured steering. Claude Code read the arXiv PDF and HTML (2604.07729). §6.8 steers at strength 0.5 at one mid-late layer, only on the Assistant turn up to a pre-filled "He feels" / "I feel". It measures the change in log-probability of the matching emotion word (Figs 52-53) and shows sampled completions (Tables 6-8). It uses no judge.
+- Asked to run the paper's original measure as well as our checklist judge, so the steering section reports both.
+
+**What AI produced vs. what we wrote:**
+
+- Claude Code wrote `src/logprob.py` (pre-filled prompt, a hook that pushes only the assistant-turn positions, word log-probabilities, seeded sampling), `notebooks/paper_logprob.ipynb` and `scripts/run_paper_logprob_brev.sh` (one command: create a Brev GPU, set it up, run the notebook, copy results back, delete the GPU).
+- Mohak chose to replicate the paper's metric next to the judge. The prompts, the strength convention, the steered positions and the measure follow the paper's §6.8. The vectors, block 23 and the residual size 198 are the same as in `steering.ipynb`.
+- `src/steering.py` is unchanged; the new hook is separate because §6.8 pushes only the assistant turn, while our generation runs push every token.
+
+**How the code was tested** (laptop, Qwen3-0.6B at block 18 with its own vectors; the Qwen3-8B run is pending):
+
+- Steered span: decodes to `<|im_start|>assistant\n<think>\n\n</think>\n\nHe feels` (positions 10-18 of 19). The user turn tokenizes the same on its own (assert passed).
+- Strength 0 → log-probs of all 14 words identical to a run with no hook (assert passed); all values finite.
+- Push size at the block output: 0.0 at the 10 user-turn positions; 59.5-59.6 at the 9 assistant positions against a 0.5 × 119.1 = 59.55 target (assert passed).
+- Word log-probs: all 14 emotion words are single tokens in Qwen's tokenizer. For multi-token words, the summed log-prob matched step-by-step decoding ("heartbroken" 2 tokens: −10.159 both ways; "discombobulated" 4 tokens: −19.236 both ways).
+- Generation: the push is applied on the prompt pass only (1 pushed pass, 11 decoding steps left alone). The same seed gives the same sample.
+- `matching_summary` on a hand-made 2×2 matrix → mean own-word change 1.5, others −0.25, own word top for 2 of 2 (expected values).
+- Full notebook run with `PAPER_LOGPROB_SMOKE=1` (outputs in gitignored `notebooks/outputs/`): own word +2.65 vs. other words −4.07 ("He feels"), +3.70 vs. −3.48 ("I feel"); own word gained the most for 10 and 9 of 14 vectors. The three figures were checked by eye for overlaps and clipping and fixed.
+- Brev script: `bash -n` passes. `DRY_RUN=1` staged a 4.0 MB copy with no `.env`, checked the job script's syntax, and listed the instance types without creating anything.
