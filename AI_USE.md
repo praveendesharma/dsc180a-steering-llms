@@ -37,3 +37,54 @@
 - Parsing and storage: inspected returned text and saved story records for correct separation and removal of formatting markers.
 - Dataset structure: checked the pilot’s story counts and intended labels against the 14 × 2 × 2 design.
 - Content: manually inspected stories for emotional clarity, premise adherence, explicit emotion language, and repeated phrasing.
+
+## 2026-11-17/19: Context and token position (Member 4, Daniel)
+
+**Tool:** Claude Opus 5.5 (claude.ai)
+**Conversations:** "Splitting emotion-vector project work" and "Steering LLMs curriculum" [[share link]]
+
+**Prompts used (summary, not verbatim):**
+
+- Shared the team's work split and asked how to approach Part 4 (paper §2.2.1–2.2.3: negation, context changes, user vs. assistant emotion).
+- Asked for a summary of what the paper did in §2.2.1–2.2.3 and how to adapt it to Qwen3-8B (which token plays the role of the paper's "assistant colon"; thinking mode off).
+- Asked for a notebook that loads Praveen's emotion vectors (`emotion_vectors.npz`, `manifest.json`) with notebook 03's settings (Qwen3-8B revision, NF4, hook point, centering) and runs the three controlled prompt pairs.
+- Pasted Colab errors and figures and asked what caused them and how to fix them.
+- Asked for help interpreting the figures and turning the numbers into slide bullets.
+
+**What Claude wrote (not typed by hand):**
+
+- `04_context_token_position.ipynb`: all code and markdown.
+  - Copied from notebook 03: model loading, quantization settings and the score formula `(h - center) · unit_vector`.
+  - Written by Claude: the per-block forward hook that scores every token, the plotting functions (token trajectories, token × block heatmaps, layer profile, user vs. assistant bars), the chat-template span finder, and the paraphrase robustness loop.
+  - Prompt pairs: drafted by Claude; I reviewed and kept them.
+
+**How the code was tested (run on Colab, T4 GPU):**
+
+- Vector file: the notebook asserts that the number of model blocks equals the block dimension of `unit_vectors` and prints the emotion count, vector shape, main block (23) and model revision.
+- Sanity check from the design: in the context pair, both prompts are identical until the outcome words, so their scores must match token by token until then. They did, and split only at "spread"/"gone".
+- Span check: printed the decoded user and assistant spans to confirm the right tokens were averaged.
+- **Bug found by inspecting output:** the first token scored about ±1000 at every block and washed out the heatmap colour scale. This is the known attention-sink effect, so the first token is set to NaN and the colour scale uses `np.nanmax`. Final-token and span averages did not use token 0, so those numbers were unaffected.
+- Colab setup: fixed the data path so it pointed to the uploaded vector files.
+- **Not run:** the §8 paraphrase robustness loop was not part of the reported results.
+
+## 2026-12-04: Part 4 cleanup for the final repo (Claude Opus 5.5, claude.ai)
+
+**Prompts used (summary):**
+
+- Exported Colab Notebook and asked Claude to check for any mistakes or necessary changes before submission
+- Asked Claude on how to fix the errors to the notebook, write the README section, and this entry.
+
+**What changed:**
+
+- Data path: replaced the hard-coded Colab path (`Path('/')`) with `outputs/emotion_extraction/ab1333f49024705c`, or `--run-dir` in the script.
+- Removed the Colab-only zip and download lines, so the code runs outside Colab.
+- User vs. assistant test: skips the empty `<think>…</think>` block that Qwen3's chat template inserts before the assistant reply, so only the reply is averaged.
+- Fixed a duplicated assignment (`S = S = ...`) and corrected the heatmap description (A and B side by side, not A − B).
+- Added `context_token_position.py`, a command-line version of the same analysis that saves figures without a display and writes the numbers to `results.json`.
+
+**How the code was tested:**
+
+- Both files compile (Python syntax check). Each notebook code cell parses.
+- **Not run:** the fixed versions have not yet been run on Qwen3-8B. No GPU was available (Colab returned "no backend with GPU available"). The committed figures come from the 2026-11-18 Colab run.
+
+**Human review:** I chose the experiments, ran the notebook on Colab, checked the figures and wrote the interpretation for the presentation and report.
