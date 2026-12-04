@@ -38,6 +38,29 @@
 - Dataset structure: checked the pilot’s story counts and intended labels against the 14 × 2 × 2 design.
 - Content: manually inspected stories for emotional clarity, premise adherence, explicit emotion language, and repeated phrasing.
 
+## 2026-11-15/16 — Full story dataset and emotion vector extraction (Praveen)
+
+**Tool:** ChatGPT / OpenAI Codex
+
+**Prompts used (summary, not verbatim):**
+
+- Asked how to scale the pilot to Qwen3-8B and generate four stories for each of 14 emotions across 20 topics.
+- Asked for help diagnosing slow generation and request timeouts on DataHub and moving the workflow to Colab.
+- Asked for an activation extraction notebook and explanations of residual-stream hooks, token pooling, and mean-centered emotion vectors.
+
+**What AI contributed:**
+
+- Helped adapt the story generation workflow for Qwen3-8B on Colab and troubleshoot generation failures.
+- Drafted the activation extraction notebook, including code to capture decoder-block outputs, pool story activations, and construct emotion vectors.
+
+**How the code was tested:**
+
+- Ran the generation notebook on Colab and checked that the final dataset contained 1,120 stories across 14 emotions and 20 topics.
+- Checked the topic-based split counts of 784 training, 168 validation, and 168 test stories.
+- Ran activation extraction and vector construction on Colab. The notebook built vectors from training stories and exported pooled story activations and raw and unit-normalized emotion vectors.
+
+**Human review and edits:** I reviewed the AI-generated code and checked the outputs as I developed the pipeline. I made edits on several occasions across all three notebooks for story generation, manual inspection, and activation extraction. I also manually spot-checked a subset of the generated stories to see whether they conveyed the intended emotion indirectly.
+
 ## 2026-11-17/19: Context and token position (Member 4, Daniel)
 
 **Tool:** Claude Opus 5.5 (claude.ai)
@@ -88,3 +111,23 @@
 - **Not run:** the fixed versions have not yet been run on Qwen3-8B. No GPU was available (Colab returned "no backend with GPU available"). The committed figures come from the 2026-11-18 Colab run.
 
 **Human review:** I chose the experiments, ran the notebook on Colab, checked the figures and wrote the interpretation for the presentation and report.
+
+## 2026-12-04 — Emotion vector pipeline cleanup (Praveen)
+
+**Tool:** ChatGPT / OpenAI Codex
+
+**Prompts used (summary, not verbatim):**
+
+- Asked how the original paper manually inspected generated stories and how to simplify our inspection notebook.
+- Asked for a review of the final pipeline and for the project overview, emotion vector pipeline documentation, and Daniel's analysis instructions to be combined in the root README.
+- Asked to combine the AI use disclosures in this file.
+
+**What AI contributed:**
+
+- Suggested a qualitative inspection workflow that displays sampled stories alongside their intended emotions and topics.
+- Revised the root README to reflect the current notebooks, explain how to access the shared data and extraction outputs, and incorporate Daniel's reproduction instructions.
+- Drafted my disclosure entries and added them to the existing AI use log.
+
+**How the changes were checked:**
+
+- Compared the README instructions with the current notebooks and verified the root README's relative links and section anchors.
