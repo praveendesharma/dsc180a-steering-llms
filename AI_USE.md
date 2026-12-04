@@ -146,3 +146,50 @@
 - `matching_summary` on a hand-made 2×2 matrix → mean own-word change 1.5, others −0.25, own word top for 2 of 2 (expected values).
 - Full notebook run with `PAPER_LOGPROB_SMOKE=1` (outputs in gitignored `notebooks/outputs/`): own word +2.65 vs. other words −4.07 ("He feels"), +3.70 vs. −3.48 ("I feel"); own word gained the most for 10 and 9 of 14 vectors. The three figures were checked by eye for overlaps and clipping and fixed.
 - Brev script: `bash -n` passes. `DRY_RUN=1` staged a 4.0 MB copy with no `.env`, checked the job script's syntax, and listed the instance types without creating anything.
+
+## 2026-12-03 — LoRA as the steering mechanism (steering baked into adapter weights)
+
+**Tool:** Claude Code (Claude Opus 5.5, terminal), with a background Claude Code agent for the code. No LLM judge is used in this experiment.
+**Conversation:** Claude Code session, local transcript (no share link)
+
+**Prompts used (summary, not verbatim):**
+
+- Asked Claude Code to continue the LoRA work for the paper's steering part: replace inference-time vector addition with a LoRA adapter that carries the steering in its weights, and compare the two.
+- Asked for the Qwen3-8B run to start in parallel on a rented GPU, and to use a faster GPU (H100) to finish sooner.
+- Asked how the LoRA results compare with our earlier inference-time steering, and asked Claude Code to write this log entry and open the pull request.
+
+**What AI produced vs. what we wrote:**
+
+- Claude Code chose the method: B fixed to residual size × emotion vector, A fit by ridge regression so A·x ≈ 1 on every token, plus an assistant-turn filter and a filter learned by gradient on KL to the vector-steered model. It also suggested reporting the result as an equivalence/deployment result rather than a new effect, since fixing B to the vector matches vector addition by construction.
+- Claude Code wrote `src/lora_steer.py`, `notebooks/lora_steering.ipynb`, `scripts/run_lora_steering_brev.sh` and `results/lora_steering/RESULTS.md`. It ran the notebook on Qwen3-0.6B (laptop, MPS) and on Qwen3-8B (Brev H100), and wrote this entry.
+- Mohak chose the experiment (LoRA in place of vector addition) and the 8B GPU run.
+- The new code reuses `src.steering`, `src.logprob`, `src.extract`, `src.judge.repetition_rate` and `src.lora` unchanged.
+
+**How the code was tested:**
+
+- Model setup (0.6B): 28 blocks, hidden size 1,024, MLP 3,072; revision c1899de… matches the 0.6B vectors; residual size at block 18 = 119.1, the same as `qwen0p6b.ipynb`; all 14 vectors have norm 1 (assert).
+- Adapter at strength 0: logits identical to the model without the adapter (torch.equal assert).
+- Push at strength 0.5: the adapter's push has cosine 0.9999 with the vector's from position 1 on (assert > 0.99), and 0.19 of the push at the first token (attention sink).
+- Filter on 27,993 held-out test-story tokens (0.6B): A·x = 0.998 ± 0.023 (target 1); assistant-turn filter 0.021 on the user turn and 0.998 on the assistant turn (targets 0 and 1).
+- One-pass log-probs vs. `src.logprob.word_logprobs`: max |diff| 0.0000 (assert). The assistant-turn vector arm reproduces the 2026-11-18 `paper_logprob` smoke numbers exactly (+2.65 / −4.07, 10 of 14).
+- A smoke pass caught one bug (a variable used before it was defined), fixed before the full runs. Full 0.6B run: exit 0.
+- Qwen3-8B on a Brev H100 (same notebook, `LORA_STEER_MODEL=8b`): A·x = 0.992 ± 0.020 on held-out test stories; the executed notebook has no error outputs. The first launch stopped on a Brev rate limit before the notebook started; the instance was kept and the run repeated.
+- Merge into `down_proj`: 0.6B gives a plain Linear with 0 hooks, max |log-prob change| vs. the adapter 0.105 (bf16 rounding); 8B gives `Linear4bit` with 0 hooks, max |log-prob change| 0.294 (NF4 rounding), and the same sampled reply as the adapter.
+
+## 2026-12-03 — Draft of the causal steering report section
+
+**Tool:** Claude Code (Claude Opus 5.5, terminal)
+**Conversation:** same Claude Code session as the entry above
+
+**Prompts used (summary, not verbatim):**
+
+- Asked Claude Code to draft my section of the Q1 final report (causal steering and the LoRA extension) from our results files and my presentation script, so I could rewrite it, and to put the draft in the team's report doc.
+
+**What AI produced vs. what we wrote:**
+
+- Claude Code drafted the prose and the dose-response table for the causal steering section and the LoRA paragraph.
+- Mohak rewrote the draft in his own words and decided what to keep. The draft reports that blocks 17 and 23 tie within their confidence intervals and that everyday prompts steer more weakly than dataset topics.
+
+**How the text was checked:**
+
+- Every number in the draft was taken from a results file: dose-response and control → `results/steering/summary_all_runs.csv`; layer sweep → `results/steering/layer_sweep_desperate.csv`; held-out vs. training topics (46.7 vs. 38.6) → `notebooks/judge_more.ipynb` output; Nov 17 LoRA → `results/lora/*.json` and `adapter_comparison.txt`; log-prob smoke test → `notebooks/outputs/paper_logprob_smoke/summary.txt`; LoRA steering → `results/lora_steering/qwen3_8b/summary.txt` and `results/lora_steering/qwen3_0p6b/summary.txt`.
