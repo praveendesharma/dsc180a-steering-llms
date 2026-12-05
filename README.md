@@ -10,6 +10,18 @@ DSC 180A Quarter 1 replication of [*Emotion Concepts and their Function in a Lar
 
 See the [AI use log](AI_USE.md) for tool use and testing notes.
 
+## Repository map
+
+| Path | Contents |
+| --- | --- |
+| `emotion_vector_pipeline/` | Story archive, generation, inspection, and activation extraction |
+| `validation_generalization/` | Validation walkthrough, single-part notebooks, and prompt inputs |
+| `emotion_geometry/` | CPU analysis script, figures, and saved geometry results |
+| `context_token_position/` | Notebook, script, and token-level figures |
+| `notebooks/`, `src/`, `scripts/` | Steering and LoRA notebooks, shared Python modules, and Brev GPU runners |
+| `results/` | Saved steering, LoRA, and probe outputs |
+| `AI_USE.md` | Team AI-use disclosures |
+
 ## Data and precomputed results
 
 - [Story dataset ZIP](emotion_vector_pipeline/data/qwen3_8b_emotion_stories_1120_v1.zip) contains the accepted story JSONL, generation manifest, attempt log, and coverage summary. The archived manifest lists an initial 100–160 word range that was removed from the final generation checks.
@@ -58,7 +70,17 @@ Use `emotion_names` and `layer_indices` from `emotion_vectors.npz` to look up th
 
 ## Validation and generalization
 
-Open the [validation walkthrough](validation_generalization/ABC_validation_walkthrough.ipynb) and set `RUN_DIR` to the extracted [artifact directory](#data-and-precomputed-results). Part A uses the saved activations and vectors on CPU. Parts B and C run prompt probes with Qwen3-8B on a CUDA GPU. Follow the [validation run guide](HOW_TO_RUN.md) for setup and execution details and the [validation notes](validation_generalization/README.md) for methods and results.
+Start with the [validation walkthrough](validation_generalization/ABC_validation_walkthrough.ipynb). Use `validation_generalization/` as the working directory so the notebook can find `prompts.json`. In §0.2, point `RUN_DIR` to the directory containing `story_activations.npz` and `emotion_vectors.npz`. From the notebook directory, the shared extraction path is:
+
+```python
+RUN_DIR = Path("../emotion_vector_pipeline/outputs/emotion_extraction/ab1333f49024705c")
+```
+
+- **Part A on CPU.** Install `numpy scipy scikit-learn matplotlib jupyter` with `python -m pip install`, start Jupyter from `validation_generalization/`, then open the walkthrough and run all cells. It loads the saved activations and skips Parts B and C without CUDA.
+- **Parts A–C on Colab.** Select a CUDA GPU runtime, make the cloned repository and unzipped archive available to Colab, and set the notebook working directory and `RUN_DIR` as above. The first setup cell installs the Colab dependencies. Run all cells and confirm `BC_MODE: full` before interpreting the prompt probes. Part A has recorded Qwen3-8B results. The repository describes the B/C prompts as draft and reports CPU dry-run checks for those parts.
+- **Optional CPU code check for Parts B and C.** Add `torch`, `transformers>=4.51,<5`, and `accelerate` to your Part A environment, then start Jupyter with `BC_MODE=dryrun jupyter notebook` from `validation_generalization/`. The dry run uses Qwen3-0.6B and random vectors.
+
+The [Part A notebook](validation_generalization/A_heldout_stories.ipynb) and [B/C notebook](validation_generalization/BC_prompt_probes_colab.ipynb) provide separate entry points. Save generated outputs from `outputs/` before ending an ephemeral Colab session.
 
 ## Emotion vector geometry
 
@@ -70,7 +92,7 @@ python -m pip install -r requirements.txt
 python geometry.py --run-dir ../emotion_vector_pipeline/outputs/emotion_extraction/ab1333f49024705c
 ```
 
-The script writes figures and a results summary. See the [geometry notes](emotion_geometry/README.md) for details.
+Point `--run-dir` at the extracted directory containing both NPZ files. The script writes figures to `emotion_geometry/figures/` and the summary to `emotion_geometry/results/summary.txt`.
 
 ## Context and token position
 
@@ -112,10 +134,17 @@ git clone https://github.com/praveendesharma/dsc180a-steering-llms.git
 cd dsc180a-steering-llms
 python3.12 -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
 
 `requirements.txt` covers `src/` and the laptop notebooks. The pipeline notebooks (01 and 03) install their own pinned versions in their first cell (`transformers<5`, `bitsandbytes`), so run them in Colab or in a separate environment. The GPU notebooks (`steering`, `steering_sweep`, `lora`) need `requirements-gpu.txt` plus a PyTorch build that matches the GPU's CUDA driver.
+
+For the CUDA environment, install a PyTorch build that matches the system first, then run `python -m pip install -r requirements-gpu.txt` from the repository root. To start the notebooks:
+
+```bash
+cd notebooks
+jupyter notebook
+```
 
 ### Reproduce the analysis
 
@@ -135,6 +164,8 @@ Run every notebook from inside `notebooks/`. The GPU ones need the unzipped data
 Copy `results/` back from the GPU machine before step 4.
 
 ### LoRA steering extension
+
+From `notebooks/`, open each linked notebook and run its setup cells first. The LoRA extension defaults to the 0.6B configuration. Set `LORA_STEER_MODEL=8b` before executing it for Qwen3-8B. Use the shared story JSONL and extraction archive for the 8B run. The Brev automation lives in [scripts/](scripts/).
 
 See the [LoRA steering notebook](notebooks/lora_steering.ipynb), [paper log-probability notebook](notebooks/paper_logprob.ipynb), and [LoRA steering results](results/lora_steering/RESULTS.md) for the extended analysis.
 
