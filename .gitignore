@@ -1,0 +1,35 @@
+# Generated outputs and large arrays (activations, vectors) never go in git.
+outputs/
+*.npz
+
+# Local copy of the ~1 GB Drive archive (activations + vectors).
+output_drive/
+
+# Python / Jupyter / environments
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+# OS and editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Python
+*.py[cod]
+venv/
+.env
+
+# Jupyter
+
+# Generated data and outputs (see the root README).
+# The dataset ZIP in emotion_vector_pipeline/data/ is committed; copies extracted from it are not.
+emotion_vector_pipeline/data/generation_v1/
+emotion_vector_pipeline/data/*.jsonl
+emotion_vector_pipeline/outputs/
+
+# Large artifacts: activation/vector archives from Google Drive and model weights
+qwen3_8b_emotion_activations_vectors_*.zip
+*.safetensors
+*.pt
+*.pth
+*.gguf
